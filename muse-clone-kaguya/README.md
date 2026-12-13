@@ -6,6 +6,14 @@ Aplikasi Android **multi-akun** untuk membuka [muse.ai](https://muse.ai) dalam *
 
 Versi saat ini: **1.3.0** · package `id.arul.museclone100` · minSdk 21 (Android 5.0+) · targetSdk 28
 
+## ⬇️ Unduh langsung (tanpa build)
+
+Nggak perlu build sendiri — APK-nya sudah jadi, tinggal unduh dan pasang:
+
+**[⬇️ Unduh Muse Clone Kaguya v1.3.0 (.apk)](https://github.com/kangcilok1st-alt/Muse-ai-android/releases/download/muse-clone-kaguya-v1.3.0/Muse.Clone.Kaguya-v1.3.0.apk)**
+
+Halaman rilisnya: https://github.com/kangcilok1st-alt/Muse-ai-android/releases/tag/muse-clone-kaguya-v1.3.0
+
 ## ✨ Fitur
 
 - **100 slot terisolasi** — tiap slot berjalan di proses sendiri (`:s1`–`:s100`) dengan `WebView.setDataDirectorySuffix`, jadi cookie/storage tiap akun terpisah total.
@@ -19,13 +27,15 @@ Versi saat ini: **1.3.0** · package `id.arul.museclone100` · minSdk 21 (Androi
 
 ## 📱 Cara install
 
-1. Build APK-nya dari source (lihat di bawah), atau pakai APK rilis yang dibagikan pemilik repo.
-2. Salin file `.apk` ke HP Android, lalu buka dan izinkan pemasangan dari sumber ini bila diminta.
+1. Unduh file `.apk` dari link **Unduh langsung** di atas.
+2. Buka file `.apk` itu di HP Android, lalu izinkan pemasangan dari sumber ini bila diminta.
 3. Buka aplikasi, ketuk **Buka** pada slot mana pun, lalu login akun Muse kamu di slot itu. Ulangi di slot lain untuk akun berikutnya.
 
 > Catatan: login Google di dalam WebView kadang ditolak Google (`disallowed_useragent`). Bila itu terjadi, login memakai email + kode verifikasi Muse.
 
-## 🛠 Cara build
+## 🛠 Cara build (opsional, hanya untuk yang mau modifikasi)
+
+Bagian ini **tidak wajib** — untuk memakai aplikasinya cukup unduh APK jadi di atas. Build sendiri hanya perlu kalau kamu mau mengubah source-nya.
 
 Build manual tanpa Gradle, memakai `aapt`/`d8`/`zipalign`/`apksigner` langsung.
 
