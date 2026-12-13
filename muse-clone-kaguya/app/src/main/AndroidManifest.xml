@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="id.arul.museclone100"
+    android:versionCode="5"
+    android:versionName="1.3.0">
+
+    <uses-sdk
+        android:minSdkVersion="21"
+        android:targetSdkVersion="28" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".CloneApp"
+        android:label="Muse Clone Kaguya"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="false"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".SlotActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity-alias
+            android:name=".Slot001"
+            android:targetActivity=".SlotActivity"
+            android:process=":s1"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot002"
+            android:targetActivity=".SlotActivity"
+            android:process=":s2"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot003"
+            android:targetActivity=".SlotActivity"
+            android:process=":s3"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot004"
+            android:targetActivity=".SlotActivity"
+            android:process=":s4"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot005"
+            android:targetActivity=".SlotActivity"
+            android:process=":s5"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot006"
+            android:targetActivity=".SlotActivity"
+            android:process=":s6"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot007"
+            android:targetActivity=".SlotActivity"
+            android:process=":s7"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot008"
+            android:targetActivity=".SlotActivity"
+            android:process=":s8"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot009"
+            android:targetActivity=".SlotActivity"
+            android:process=":s9"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot010"
+            android:targetActivity=".SlotActivity"
+            android:process=":s10"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot011"
+            android:targetActivity=".SlotActivity"
+            android:process=":s11"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot012"
+            android:targetActivity=".SlotActivity"
+            android:process=":s12"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot013"
+            android:targetActivity=".SlotActivity"
+            android:process=":s13"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot014"
+            android:targetActivity=".SlotActivity"
+            android:process=":s14"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot015"
+            android:targetActivity=".SlotActivity"
+            android:process=":s15"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot016"
+            android:targetActivity=".SlotActivity"
+            android:process=":s16"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot017"
+            android:targetActivity=".SlotActivity"
+            android:process=":s17"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot018"
+            android:targetActivity=".SlotActivity"
+            android:process=":s18"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot019"
+            android:targetActivity=".SlotActivity"
+            android:process=":s19"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot020"
+            android:targetActivity=".SlotActivity"
+            android:process=":s20"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot021"
+            android:targetActivity=".SlotActivity"
+            android:process=":s21"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot022"
+            android:targetActivity=".SlotActivity"
+            android:process=":s22"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot023"
+            android:targetActivity=".SlotActivity"
+            android:process=":s23"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot024"
+            android:targetActivity=".SlotActivity"
+            android:process=":s24"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot025"
+            android:targetActivity=".SlotActivity"
+            android:process=":s25"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot026"
+            android:targetActivity=".SlotActivity"
+            android:process=":s26"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot027"
+            android:targetActivity=".SlotActivity"
+            android:process=":s27"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot028"
+            android:targetActivity=".SlotActivity"
+            android:process=":s28"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot029"
+            android:targetActivity=".SlotActivity"
+            android:process=":s29"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot030"
+            android:targetActivity=".SlotActivity"
+            android:process=":s30"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot031"
+            android:targetActivity=".SlotActivity"
+            android:process=":s31"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot032"
+            android:targetActivity=".SlotActivity"
+            android:process=":s32"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot033"
+            android:targetActivity=".SlotActivity"
+            android:process=":s33"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot034"
+            android:targetActivity=".SlotActivity"
+            android:process=":s34"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot035"
+            android:targetActivity=".SlotActivity"
+            android:process=":s35"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot036"
+            android:targetActivity=".SlotActivity"
+            android:process=":s36"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot037"
+            android:targetActivity=".SlotActivity"
+            android:process=":s37"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot038"
+            android:targetActivity=".SlotActivity"
+            android:process=":s38"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot039"
+            android:targetActivity=".SlotActivity"
+            android:process=":s39"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot040"
+            android:targetActivity=".SlotActivity"
+            android:process=":s40"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot041"
+            android:targetActivity=".SlotActivity"
+            android:process=":s41"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot042"
+            android:targetActivity=".SlotActivity"
+            android:process=":s42"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot043"
+            android:targetActivity=".SlotActivity"
+            android:process=":s43"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot044"
+            android:targetActivity=".SlotActivity"
+            android:process=":s44"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot045"
+            android:targetActivity=".SlotActivity"
+            android:process=":s45"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot046"
+            android:targetActivity=".SlotActivity"
+            android:process=":s46"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot047"
+            android:targetActivity=".SlotActivity"
+            android:process=":s47"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot048"
+            android:targetActivity=".SlotActivity"
+            android:process=":s48"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot049"
+            android:targetActivity=".SlotActivity"
+            android:process=":s49"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot050"
+            android:targetActivity=".SlotActivity"
+            android:process=":s50"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot051"
+            android:targetActivity=".SlotActivity"
+            android:process=":s51"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot052"
+            android:targetActivity=".SlotActivity"
+            android:process=":s52"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot053"
+            android:targetActivity=".SlotActivity"
+            android:process=":s53"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot054"
+            android:targetActivity=".SlotActivity"
+            android:process=":s54"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot055"
+            android:targetActivity=".SlotActivity"
+            android:process=":s55"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot056"
+            android:targetActivity=".SlotActivity"
+            android:process=":s56"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot057"
+            android:targetActivity=".SlotActivity"
+            android:process=":s57"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot058"
+            android:targetActivity=".SlotActivity"
+            android:process=":s58"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot059"
+            android:targetActivity=".SlotActivity"
+            android:process=":s59"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot060"
+            android:targetActivity=".SlotActivity"
+            android:process=":s60"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot061"
+            android:targetActivity=".SlotActivity"
+            android:process=":s61"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot062"
+            android:targetActivity=".SlotActivity"
+            android:process=":s62"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot063"
+            android:targetActivity=".SlotActivity"
+            android:process=":s63"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot064"
+            android:targetActivity=".SlotActivity"
+            android:process=":s64"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot065"
+            android:targetActivity=".SlotActivity"
+            android:process=":s65"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot066"
+            android:targetActivity=".SlotActivity"
+            android:process=":s66"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot067"
+            android:targetActivity=".SlotActivity"
+            android:process=":s67"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot068"
+            android:targetActivity=".SlotActivity"
+            android:process=":s68"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot069"
+            android:targetActivity=".SlotActivity"
+            android:process=":s69"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot070"
+            android:targetActivity=".SlotActivity"
+            android:process=":s70"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot071"
+            android:targetActivity=".SlotActivity"
+            android:process=":s71"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot072"
+            android:targetActivity=".SlotActivity"
+            android:process=":s72"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot073"
+            android:targetActivity=".SlotActivity"
+            android:process=":s73"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot074"
+            android:targetActivity=".SlotActivity"
+            android:process=":s74"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot075"
+            android:targetActivity=".SlotActivity"
+            android:process=":s75"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot076"
+            android:targetActivity=".SlotActivity"
+            android:process=":s76"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot077"
+            android:targetActivity=".SlotActivity"
+            android:process=":s77"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot078"
+            android:targetActivity=".SlotActivity"
+            android:process=":s78"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot079"
+            android:targetActivity=".SlotActivity"
+            android:process=":s79"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot080"
+            android:targetActivity=".SlotActivity"
+            android:process=":s80"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot081"
+            android:targetActivity=".SlotActivity"
+            android:process=":s81"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot082"
+            android:targetActivity=".SlotActivity"
+            android:process=":s82"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot083"
+            android:targetActivity=".SlotActivity"
+            android:process=":s83"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot084"
+            android:targetActivity=".SlotActivity"
+            android:process=":s84"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot085"
+            android:targetActivity=".SlotActivity"
+            android:process=":s85"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot086"
+            android:targetActivity=".SlotActivity"
+            android:process=":s86"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot087"
+            android:targetActivity=".SlotActivity"
+            android:process=":s87"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot088"
+            android:targetActivity=".SlotActivity"
+            android:process=":s88"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot089"
+            android:targetActivity=".SlotActivity"
+            android:process=":s89"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot090"
+            android:targetActivity=".SlotActivity"
+            android:process=":s90"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot091"
+            android:targetActivity=".SlotActivity"
+            android:process=":s91"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot092"
+            android:targetActivity=".SlotActivity"
+            android:process=":s92"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot093"
+            android:targetActivity=".SlotActivity"
+            android:process=":s93"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot094"
+            android:targetActivity=".SlotActivity"
+            android:process=":s94"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot095"
+            android:targetActivity=".SlotActivity"
+            android:process=":s95"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot096"
+            android:targetActivity=".SlotActivity"
+            android:process=":s96"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot097"
+            android:targetActivity=".SlotActivity"
+            android:process=":s97"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot098"
+            android:targetActivity=".SlotActivity"
+            android:process=":s98"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot099"
+            android:targetActivity=".SlotActivity"
+            android:process=":s99"
+            android:exported="false" />
+        <activity-alias
+            android:name=".Slot100"
+            android:targetActivity=".SlotActivity"
+            android:process=":s100"
+            android:exported="false" />
+    </application>
+</manifest>
