@@ -14,6 +14,15 @@ Nggak perlu build sendiri — APK-nya sudah jadi, tinggal unduh dan pasang:
 
 Halaman rilisnya: https://github.com/kangcilok1st-alt/Muse-ai-android/releases/tag/muse-clone-kaguya-v1.3.0
 
+## 📸 Preview
+
+| Daftar 100 slot | Panel chip & Mode PC | Ikon & tema Kaguya |
+|---|---|---|
+| ![Preview daftar slot Muse Clone Kaguya](preview/preview-daftar-slot.svg) | ![Preview panel chip dan Mode PC](preview/preview-panel-mode-pc.svg) | ![Preview ikon dan tema Kaguya](preview/preview-ikon-tema.svg) |
+| 100 slot terisolasi, pencarian, filter, status sesi asli, label HP/PC per slot. | Chip melayang membuka panel pindah cepat, ganti Mode HP/PC, reload, reset sesi. | Background Kaguya Shinomiya + ikon launcher wajah Kaguya melet. |
+
+> Gambar preview adalah mockup tampilan v1.3.0 dengan nama slot contoh generik.
+
 ## ✨ Fitur
 
 - **100 slot terisolasi** — tiap slot berjalan di proses sendiri (`:s1`–`:s100`) dengan `WebView.setDataDirectorySuffix`, jadi cookie/storage tiap akun terpisah total.
