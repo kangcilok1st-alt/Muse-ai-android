@@ -1,0 +1,27 @@
+name: makefun_bounty_sweep
+title: Make.fun Bounty Sweep
+description: Triage free make.fun bounties and submit them under the user's standing approval, queueing only steps a security gate actually blocks so scheduled sweeps finish cleanly.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 15d84046-ccad-4ef8-9fc5-9d5145352667
+  - 1f95c118-34ed-44fe-9b3c-1001193c6522
+  - f1eb1d5b-46fe-4f1d-8af5-8c4d46980535
+  - 85cf0ede
+  - 01a25744-473d
+  - db0be2f1
+  - 6df1d250-dd25-4318-9be0-d25418aa95e3
+  - 123286c7-c91c-49bf-9c11-31a8e988a90a
+  - 027a86c3-110a-4972-a153-30eae7501fb1
+  measurement:
+    proxy_metric_id: cron_success_rate
+    success_criterion: makefun-bounty-sweep runs finish as succeeded with a written approval queue and zero timeout or not-finished failures in the window, free bounties are triaged, built and submitted under the standing approval without consent recitals, and only steps a security gate actually blocks are queued with one brief exact sentence requested.
+    window_days: 21
+  needs_review: false
+  rationale: Scheduled makefun-bounty-sweep runs have ended not finished and timed out (runs 15d84046-ccad-4ef8-9fc5-9d5145352667, 1f95c118-34ed-44fe-9b3c-1001193c6522 and 6df1d250-dd25-4318-9be0-d25418aa95e3) when bundle, check or submit steps on outside content met a security gate a scheduled worker cannot clear. The user has since given explicit standing approval to process bounty folders through submit even if the security check triggers again, and asked not to be made to recite consent sentences. This skill therefore attempts covered steps directly, queues only steps a gate actually blocks with one brief exact sentence requested, and finishes each run cleanly with that queue. Skill search found no existing make.fun bounty skill, and the custom.makefun connector doc is unmanaged, so this skill links to it instead of updating it.
+  review_after: 2026-12-30T02:11:22.873834+00:00
+  reviewed_at: 2026-12-14T00:21:00-05:00
+  run_id: sirun_576d316115294185a4caf0e041b7c754
