@@ -29,11 +29,12 @@ Recap semua skill yang terpasang di agent Muse milik Kang Cilok, dibuat 14 Desem
 
 - `daftar-skill-agent.md` — daftar lengkap 1.695 skill berkelompok abjad A–Z: nama, sumber (custom/sistem), deskripsi singkat, dan link repo sumber bila diketahui.
 - `daftar-skill-agent.csv` — data yang sama dalam format CSV (kolom: `nama,deskripsi,sumber,link_repo`), enak dibuka di spreadsheet atau diolah script.
+- [`isi-skill/`](isi-skill/) — **isi lengkap dan asli 7 skill video** (subtitle-pro, thumbnail-maker, video-editor, ai-video-prompts, openshorts, youtube-clipper, viral-animation-prompting), disalin apa adanya dari mesin agent, siap disalin ke folder custom skills kamu. Lihat [`isi-skill/README.md`](isi-skill/README.md) untuk cara install-nya.
 
 ## Cara pakai
 
 1. Cari skill yang dibutuhkan di `daftar-skill-agent.md` (Ctrl+F nama atau kata kunci, misalnya "blender", "video", "affiliate").
-2. Kalau ada link repo-nya, buka repo itu untuk melihat isi skill aslinya dan cara install-nya.
+2. Kalau ada link repo-nya, buka repo itu untuk melihat isi skill aslinya dan cara install-nya. Untuk 7 skill video di atas, isinya langsung tersedia di [`isi-skill/`](isi-skill/).
 3. Untuk skill berlabel "tidak diketahui", sumber reponya memang belum tercatat — jangan asal tebak repo dengan nama mirip; periksa dulu isi dan keamanannya sebelum install.
 4. Di agent Muse, skill dipakai cukup dengan memerintah hasilnya secara biasa, atau menyebut nama skill-nya bila ingin skill tertentu.
 
