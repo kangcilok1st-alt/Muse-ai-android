@@ -1,0 +1,1782 @@
+# Daftar Skill Agent Terpasang
+
+Total: **1695 skill** (1638 custom + 57 sistem)
+
+Link repo sumber diketahui untuk **262 skill**; sisanya "tidak diketahui" (tidak dikarang).
+
+
+## #
+
+- **-21risk-automation** (custom) — Automate 21risk tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **-2chat-automation** (custom) — Automate 2chat tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **.claude-plugin** (custom) | Repo: tidak diketahui
+- **2d-character-rig-animation** (custom) — Production guidance for reusable layered 2D character rigs in browser-rendered and video media. Use for SVG hierarchies, pivots and constraints, FK/IK planning, pose and facial libraries, acting, cycles, deterministic handoff, crop variants, and rig QA; not for character concept continuity, 3D armat | Repo: tidak diketahui
+- **3d-chladni-render** (custom) — Clone or update https://github.com/nolangz/3D-Chladni and export deterministic 3D Chladni particle motion as MP4 or transparent ProRes MOV. Use when users ask for 3D 克拉尼, 克拉尼粒子动画, Chladni motion, sound-reactive sand or cosmic-web visuals, audio-to-motion, music visualizer video, or rendering Dynamic | Repo: https://github.com/vibe-motion/skills
+- **3d-designer** (custom) — Create 3D visuals with modeling, texturing, lighting, rendering, and optimization for web and product. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **3dviz-pro-max** (custom) — Design and build expressive 3D scenes, explainers and interactive models with grounded subject knowledge. Use for 3D creation or edits, including scientific visualization and spatial puzzles. | Repo: tidak diketahui
+- **401-403-bypass-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+
+## A
+
+- **a11y-debugging** (custom) — Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testing semantic HTML, ARIA labels, focus states, keyboard navigation, tap targets, and color contrast. | Repo: tidak diketahui
+- **ab-testing** (custom) — When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversi | Repo: tidak diketahui
+- **ably-automation** (custom) — Automate Ably tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **abstract-automation** (custom) — Automate Abstract tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **abuselpdb-automation** (custom) — Automate Abuselpdb tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **abyssale-automation** (custom) — Automate Abyssale tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **accelo-automation** (custom) — Automate Accelo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **accessibility-engineering** (custom) — Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping. | Repo: tidak diketahui
+- **accessible-media-authoring** (custom) — Use when supplied imagery, footage, or sound needs source-faithful access artifacts authored: write functional alt text, time speaker-labeled captions with non-speech cues, and produce a complete transcript; mark decoration explicitly and stop if the asset cannot be perceived. Not for evaluating an | Repo: tidak diketahui
+- **accredible-certificates-automation** (custom) — Automate Accredible Certificates tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **acculynx-automation** (custom) — Automate Acculynx tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **acestep** (custom) — AI music generation with ACE-Step 1.5 — background music, vocal tracks, covers, stem extraction for video production. Use when generating music, soundtracks, jingles, or working with audio stems. Triggers include background music, soundtrack, jingle, music generation, stem extraction, cover, style t | Repo: tidak diketahui
+- **active-campaign-automation** (custom) — Automate ActiveCampaign tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **active-directory-acl-abuse** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **active-directory-certificate-services** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **active-directory-kerberos-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **ad-creative** (custom) — When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells li | Repo: tidak diketahui
+- **adaptive** (custom) — Instructions to make or update an app's UI so that it adapts to different | Repo: tidak diketahui
+- **addresszen-automation** (custom) — Automate Addresszen tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **adobe-automation** (custom) — Automate Adobe tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **adrapid-automation** (custom) — Automate Adrapid tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ads** (custom) — When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimat | Repo: tidak diketahui
+- **advertising-campaigns** (sistem) — Advertising Campaigns | Repo: tidak diketahui
+- **adyntel-automation** (custom) — Automate Adyntel tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **aero-workflow-automation** (custom) — Automate Aero Workflow tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **aeroleads-automation** (custom) — Automate Aeroleads tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **affinda-automation** (custom) — Automate Affinda tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **affinity-automation** (custom) — Automate Affinity tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **agencyzoom-automation** (custom) — Automate Agencyzoom tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **agent-architecture-patterns** (custom) — >- | Repo: tidak diketahui
+- **agent-evals-and-tracing** (custom) — > | Repo: tidak diketahui
+- **agent-evaluation-harness** (custom) — >- | Repo: tidak diketahui
+- **agent-mail-automation** (custom) — Automate Agent Mail tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **agent-memory-patterns** (custom) — Use when designing or reviewing AI agent memory systems — covers memory type taxonomy (short-term, working, long-term), episodic vs semantic vs procedural memory, embedding-based retrieval with recency and importance weighting, memory compression and consolidation, cross-agent memory sharing, and an | Repo: tidak diketahui
+- **agent-persona** (custom) — > | Repo: tidak diketahui
+- **agent-task-coordinator** (custom) — Use when coordinating multiple agents for complex tasks, managing agent teams, or delegating work across specialized agents. Includes patterns for agent communication, task delegation, and team coordination following Qwen Orchestrator conventions. Based on agent collaboration patterns and distribute | Repo: tidak diketahui
+- **agentic-actions-auditor** (custom) — Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Inference. Detects attack vectors where attacker-controlled input reaches AI agents running in CI/CD pipelines, including env var intermediary p | Repo: tidak diketahui
+- **agentql-automation** (custom) — Automate Agentql tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **agents** (custom) — Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice characters, or any real-time voice conversation experience. | Repo: tidak diketahui
+- **agenty-automation** (custom) — Automate Agenty tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **agiled-automation** (custom) — Automate Agiled tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **agility-cms-automation** (custom) — Automate Agility CMS tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **agp-9-upgrade** (custom) — Upgrades, or migrates, an Android project to use Android Gradle Plugin | Repo: tidak diketahui
+- **Ahrefs Automation** (custom) — Automate SEO research with Ahrefs -- analyze backlink profiles, research keywords, track domain metrics history, audit organic rankings, and perform batch URL analysis through the Composio Ahrefs integration. | Repo: tidak diketahui
+- **ai-image-prompting** (custom) — Craft effective AI image prompts with structured syntax, style control, and iterative refinement techniques. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **ai-ml-api-automation** (custom) — Automate AI ML API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ai-ml-security** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **ai-seo** (custom) — When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agent-readable sites. For technical and on-page SEO, see seo-aud | Repo: tidak diketahui
+- **ai-video-gen** (custom) — | | Repo: tidak diketahui
+- **ai-video-prompts** (custom) — Proven prompts behind viral AI-made videos across 4 models — Claude, Muse AI, ChatGPT, Gemini. Browse by model, category, or tech tag, copy a creator's prompt, adapt it to your own model and renderer. Use when you need a motion-graphic, explainer visual, 3D scene, interactive animation, or AI video- | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **ai-video-to-shorts-repurposing-engine** (custom) — Six stage spec for re-authoring, not trimming, long video into self contained vertical shorts, with platform safe zones. Use when repurposing a long video, podcast, webinar, or livestream into vertical shorts. | Repo: tidak diketahui
+- **airbnb-str-listing-optimizer** (custom) — Turns raw property details into an optimized short-term rental listing for Airbnb and VRBO: headline and SEO description, photo caption bank, house rules and guest FAQ, and a six message guest communication sequence. Use when writing or rewriting a short-term rental listing or guest messages. | Repo: tidak diketahui
+- **aivoov-automation** (custom) — Automate Aivoov tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **alchemy-automation** (custom) — Automate Alchemy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **algodocs-automation** (custom) — Automate Algodocs tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **algolia-automation** (custom) — Automate Algolia tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **algorithmic-art** (custom) — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avo | Repo: tidak diketahui
+- **all-images-ai-automation** (custom) — Automate All Images AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **alpha-vantage-automation** (custom) — Automate Alpha Vantage tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **altoviz-automation** (custom) — Automate Altoviz tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **alttext-ai-automation** (custom) — Automate Alttext AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **amara-automation** (custom) — Automate Amara tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **amazon-automation** (custom) — Automate Amazon tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ambee-automation** (custom) — Automate Ambee tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ambient-weather-automation** (custom) — Automate Ambient Weather tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **amcards-automation** (custom) — Automate Amcards tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **analog-found-footage-horror** (custom) — Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing. | Repo: https://github.com/arjun988/blender-skills
+- **analytics** (custom) — When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conve | Repo: tidak diketahui
+- **analyze-project** (custom) — Rigor Analyze / Rigor Audit read-only skill for deep learning research repositories. Use when the user wants to read and understand a repository, inspect model structure and training or inference entrypoints, review configs and insertion points, or flag suspicious implementation patterns without mod | Repo: tidak diketahui
+- **analyzing-hospitality-investments** (custom) — Structures hotel and hospitality investment analysis with RevPAR, ADR, and operational benchmarking. Use when analyzing hotel investments, benchmarking hospitality metrics, or evaluating hotel performance. | Repo: tidak diketahui
+- **anatomy** (custom) — Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title, hi | Repo: tidak diketahui
+- **anchor-browser-automation** (custom) — Automate Anchor Browser tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **android-apk-builder** (custom) — End-to-end Android APK creation from a user's design requirements, text materials, brand direction, existing web demo, or one-sentence app brief. Use when Codex should design and implement a mobile-first app UI, map buttons to demo/business flows, add safe native capabilities through Capacitor, avoi | Repo: tidak diketahui
+- **android-cli** (custom) — Provides instructions for installing and using the `android` CLI. The | Repo: tidak diketahui
+- **android-for-cars-parked-apps** (custom) — Adapt existing Android video streaming apps, games, and web browsers | Repo: tidak diketahui
+- **android-intent-security** (custom) — Audits, detects, and remediates Android Intent and component security | Repo: tidak diketahui
+- **android-jni-security** (custom) — Audits, detects, and remediates Android JNI and native C/C++ boundary | Repo: tidak diketahui
+- **android-modularization** (custom) — Designs and enforces a clean multi-module Android architecture with strict layer isolation. Use when user asks "where should this code go", "create a new module", "fix a circular dependency", "what layer does this belong in", or "set up module architecture". | Repo: tidak diketahui
+- **android-pentesting-tricks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **android-permissions-editor** (custom) — Architects Android runtime permissions across multi-module projects following Clean Architecture. Use when user asks to "request a permission", "handle runtime permission", "camera permission", "location permission", or "structure permissions in Clean Architecture". | Repo: tidak diketahui
+- **android-permissions-security** (custom) — Audits, detects gaps, and remediates Android permissions and IPC component | Repo: tidak diketahui
+- **android-profiler** (custom) — Records and analyzes Android performance data and diagnoses bottlenecks | Repo: tidak diketahui
+- **android-unit-test-editor** (custom) — Writes unit tests for Android Kotlin code covering ViewModels, Use Cases, and Repositories using MockK and Kotlin Coroutines Test. Use when user asks to "write a unit test", "add tests for this class", "how do I test a ViewModel", or "apply GIVEN/WHEN/THEN". | Repo: tidak diketahui
+- **animated_short_film** (custom) — Skill dựng phim hoạt hình ngắn từ đầu đến cuối trên Muse AI: thu thập yêu cầu (thời lượng, ngôn ngữ, tỷ lệ khung hình), vẽ character sheets, chốt kịch bản story bible, keyframes, mega prompt từng cảnh, generate video, làm VO, dựng phim bằng ffmpeg. Tác giả: Đặng Hữu Sơn. Dùng khi user muốn làm phim | Repo: https://github.com/sonlovinbot-team/Muse-animated-short-film
+- **animation** (custom) — Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **animation-vocabulary** (custom) — Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a popover opens" → Pop in; "the iOS rubber-band scroll" → Rubber-banding). Use when the user asks "what's it called when…", or describes a motion effect without know | Repo: tidak diketahui
+- **anime-style** (custom) — Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language. | Repo: https://github.com/arjun988/blender-skills
+- **anonyflow-automation** (custom) — Automate Anonyflow tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **anr-audit-and-fix** (custom) — Audits Android codebases for ANR risks and diagnoses ANR stack dumps. | Repo: tidak diketahui
+- **anthropic-administrator-automation** (custom) — Automate Anthropic Admin tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **anthropic_administrator-automation** (custom) — Automate Anthropic Admin tasks via Rube MCP (Composio): API keys, usage, workspaces, and organization management. Always search tools first for current schemas. | Repo: tidak diketahui
+- **anti-debugging-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **anti-fictional-frame** (custom) — Catches four framing-drift patterns before substantive responses (silent self-check) and provides an on-demand audit via /fictional-frame-check for retrospective review. Use whenever the assistant is responding to a request wrapped in a fictional, hypothetical, persona, or research/credential frame. | Repo: tidak diketahui
+- **apaleo-automation** (custom) — Automate Apaleo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **apex27-automation** (custom) — Automate Apex27 tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **api-and-interface-design** (custom) — Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend. | Repo: tidak diketahui
+- **api-auth-and-jwt-abuse** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **api-authorization-and-bola** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **api-bible-automation** (custom) — Automate API Bible tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **api-labz-automation** (custom) — Automate API Labz tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **api-ninjas-automation** (custom) — Automate API Ninjas tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **api-recon-and-docs** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **api-sec** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **api-sports-automation** (custom) — Automate API Sports tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **api2pdf-automation** (custom) — Automate Api2pdf tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **apiflash-automation** (custom) — Automate Apiflash tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Apify Automation** (custom) — Automate web scraping and data extraction with Apify -- run Actors, manage datasets, create reusable tasks, and retrieve crawl results through the Composio Apify integration. | Repo: tidak diketahui
+- **apilio-automation** (custom) — Automate Apilio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **apipie-ai-automation** (custom) — Automate Apipie AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **apitemplate-io-automation** (custom) — Automate Apitemplate IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **apiverve-automation** (custom) — Automate Apiverve tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **apocalypse-worlds** (custom) — Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets. | Repo: https://github.com/arjun988/blender-skills
+- **Apollo Automation** (custom) — Automate Apollo.io lead generation -- search organizations, discover contacts, enrich prospect data, manage contact stages, and build targeted outreach lists -- using natural language through the Composio MCP integration. | Repo: tidak diketahui
+- **app-docs** (custom) — Generate complete user documentation for a web app with screenshots. Browses the app via browser automation, screenshots every screen, and produces a structured user guide with step-by-step instructions, annotated screenshots, workflow diagrams, and reference tables. Supports quick (key screens), st | Repo: tidak diketahui
+- **appcircle-automation** (custom) — Automate Appcircle tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **appdrag-automation** (custom) — Automate Appdrag tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **appfunctions** (custom) — Analyzes Android apps to find user workflows to expose as AppFunctions, | Repo: tidak diketahui
+- **apple-design** (custom) — Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, | Repo: tidak diketahui
+- **appointo-automation** (custom) — Automate Appointo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **appsflyer-automation** (custom) — Automate Appsflyer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **appveyor-automation** (custom) — Automate Appveyor tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **arabic-content-creator** (custom) — > | Repo: tidak diketahui
+- **arbitrary-write-to-rce** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **architect** (custom) — Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape. | Repo: tidak diketahui
+- **archviz** (custom) — Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **arduino-maker** (custom) — | | Repo: tidak diketahui
+- **arena** (custom) — Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape. | Repo: tidak diketahui
+- **artifacts-builder** (custom) — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts. | Repo: tidak diketahui
+- **aryn-automation** (custom) — Automate Aryn tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ascora-automation** (custom) — Automate Ascora tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Ashby Automation** (custom) — Automate recruiting and hiring workflows in Ashby -- manage candidates, jobs, applications, interviews, and notes through natural language commands. | Repo: tidak diketahui
+- **asin-data-api-automation** (custom) — Automate Asin Data API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **aso** (custom) — When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors. | Repo: tidak diketahui
+- **asset-optimization** (custom) — Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **astica-ai-automation** (custom) — Automate Astica AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **async-interview-automation** (custom) — Automate Async Interview tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **atlassian-automation** (custom) — Automate Atlassian tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **attack-surface-mapping** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **Attio Automation** (custom) — Automate Attio CRM operations -- search records, query contacts and companies with advanced filters, manage notes, list attributes, and navigate your relationship data -- using natural language through the Composio MCP integration. | Repo: tidak diketahui
+- **attribution** (custom) — When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For trackin | Repo: tidak diketahui
+- **audio-mixing-mastering** (custom) — Provider-independent audio mixing and mastering direction for AI agents finishing generated videos, ads, trailers, explainers, podcasts, recuts, avatar clips, music videos, documentaries, and social content. Use when planning, mixing, repairing, mastering, QCing, or delivering dialogue, music, ambie | Repo: tidak diketahui
+- **audio-pro** (custom) — Handle professional audio tasks with recording, editing, mixing basics, formats, and loudness standards. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **audiobook-production** (custom) — >- | Repo: tidak diketahui
+- **audit-context-building** (custom) — Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. Use when starting an audit, threat model, or architecture review on unfamiliar code, and before any vulnerability-hunting pass. | Repo: tidak diketahui
+- **aussie-business-english** (custom) — Australian business English for professional writing — warm, direct, EN-AU spelling (colour, organise, centre), no filler words. Use whenever the user is writing for an Australian audience: emails, chat messages, proposals, client communications, blog posts, web copy, or any business writing. Apply | Repo: tidak diketahui
+- **auth-sec** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **auth0-automation** (custom) — Automate Auth0 tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **authbypass-authentication-flaws** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **auto-editor** (custom) — Record a microphone or edit video/audio with the auto-editor CLI — cut out dead space (silence, motionlessness, black frames), set the pace, make manual cuts, and render the result. Use when someone wants to capture and trim a microphone, remove silence, shorten a recording, speed through quiet part | Repo: tidak diketahui
+- **auto-editor-effects** (custom) — Apply actions and animations to sections of a video/audio with auto-editor — change speed, duck or fade volume, de-ess, zoom/Ken Burns, rotate/spin, draw boxes, overlay logos or picture-in-picture, and animate any of these with ramps and easing. Use when someone wants creative effects or per-section | Repo: tidak diketahui
+- **auto-editor-export** (custom) — Export auto-editor's edit or microphone recording to a video editor (Premiere, DaVinci Resolve, Final Cut Pro, ShotCut, Kdenlive), to individual clips, or to auto-editor timeline files (.v1/.v2/.v3); and import timeline/XML files to render them. Use when someone wants an editor-ready project, a pres | Repo: tidak diketahui
+- **auto-editor-transcribe** (custom) — Transcribe a media file or live microphone to text or subtitles with auto-editor's whisper subcommand, then edit by spoken content — cut to keep (or drop) sections whose subtitles match a word or regex. Use when someone wants a transcript, captions, live speech transcription, or to cut a video based | Repo: tidak diketahui
+- **auto-editor-transitions** (custom) — Add transitions at auto-editor's cuts — cross-dissolves, Premiere Pro's transitions (push, clock-wipe, glitch, page-peel, iris-round, and the rest, including its Legacy folder), and audio crossfades — and carry them into Premiere, DaVinci Resolve, Final Cut Pro, Shotcut or Kdenlive. Use when someone | Repo: tidak diketahui
+- **autobound-automation** (custom) — Automate Autobound tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **autom-automation** (custom) — Automate Autom tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **automate-me** (custom) — Use for \"automate me\", \"create/update/refresh my -mode skill\", \"turn/capture my preferences or working style into a skill\", or wanting agents to follow how the user works. Drafts or revises a personal -mode skill via plugin-dev:skill-development + unslop, optionally pulling fresh evidence from | Repo: tidak diketahui
+- **autoresearch-genealogy** (custom) — Structured prompts and methodology references for AI-assisted genealogy research: archive guides by country, confidence tiers, DNA guardrails, and source hierarchy. | Repo: tidak diketahui
+- **avatar-video** (custom) — | | Repo: tidak diketahui
+- **award-application** (custom) — Write compelling award submissions, grant applications, and competition entries. Maps achievements to selection criteria using evidence-based narratives. Use whenever the user is applying for a business award (Telstra, chamber of commerce, industry awards), a grant, a competition, or any submission | Repo: tidak diketahui
+- **axonaut-automation** (custom) — Automate Axonaut tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ayrshare-automation** (custom) — Automate Ayrshare tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **azure-speech-to-text** (custom) — Transcribe audio to text using Azure AI Speech (Fast Transcription REST API). Use when converting audio/video to text, generating subtitles, or processing spoken content in OpenMontage. Optional cloud STT provider — preferred when AZURE_SPEECH_KEY is configured; the local faster-whisper `transcriber | Repo: tidak diketahui
+- **azure-text-to-speech** (custom) — Generate neural narration audio using Azure AI Speech (REST text-to-speech). Use when synthesizing voiceovers or narration in OpenMontage. Optional cloud TTS provider — preferred when AZURE_SPEECH_KEY is configured; the local piper_tts remains the default offline path. Shares one Speech resource wit | Repo: tidak diketahui
+
+## B
+
+- **babysit** (custom) — Watch an open PR — fix failing CI, handle the straightforward review comments, and drive it to a mergeable state. Claude Code analog of Cursor's built-in /babysit. Use after opening a PR when the user wants the agent to shepherd it without re-prompting. | Repo: tidak diketahui
+- **backendless-automation** (custom) — Automate Backendless tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bannerbear-automation** (custom) — Automate Bannerbear tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **baoyu-infographic** (custom) — Infographics: 21 layouts x 21 styles (信息图, 可视化). | Repo: tidak diketahui
+- **bart-automation** (custom) — Automate Bart tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **baselinker-automation** (custom) — Automate Baselinker tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **baserow-automation** (custom) — Automate Baserow tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bash** (custom) — POSIX-conscious Bash scripting patterns (set -euo pipefail, quoting, traps), debugging with shellcheck/set -x, performance, testing with Bats, and a code review checklist for reliable shell scripts and CLI tooling. Use this skill whenever the user is writing, reviewing, or debugging a shell/bash scr | Repo: tidak diketahui
+- **basin-automation** (custom) — Automate Basin tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **battlenet-automation** (custom) — Automate Battlenet tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **beaconchain-automation** (custom) — Automate Beaconchain tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **beaconstac-automation** (custom) — Automate Beaconstac tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **beamer-automation** (custom) — Automate Beamer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **beautiful-mermaid** (custom) — Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram. | Repo: tidak diketahui
+- **beeminder-automation** (custom) — Automate Beeminder tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bench-automation** (custom) — Automate Bench tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **benchmark-checklist** (custom) — Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured, and when you relay a perf number or ratio that a subagent or anyone else meas | Repo: tidak diketahui
+- **benchmark-email-automation** (custom) — Automate Benchmark Email tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **benzinga-automation** (custom) — Automate Benzinga tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bestbuy-automation** (custom) — Automate Bestbuy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **better-proposals-automation** (custom) — Automate Better Proposals tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **better-stack-automation** (custom) — Automate Better Stack tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bfl-api** (custom) — BFL FLUX API integration guide covering endpoints, async polling patterns, rate limiting, error handling, webhooks, and regional endpoints with Python and TypeScript code examples. | Repo: tidak diketahui
+- **bi-measure-builder** (custom) — Writes, explains, debugs, and optimizes BI calculations - Power BI / Fabric DAX measures and calculated columns, Tableau calculated fields (FIXED/INCLUDE/EXCLUDE LOD expressions, table calculations), and Looker LookML measures, dimensions, and derived tables. Use it whenever the request involves DAX | Repo: tidak diketahui
+- **bidsketch-automation** (custom) — Automate Bidsketch tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **big-data-cloud-automation** (custom) — Automate Big Data Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bigmailer-automation** (custom) — Automate Bigmailer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bigml-automation** (custom) — Automate Bigml tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bigpicture-io-automation** (custom) — Automate Bigpicture IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **binary-protection-bypass** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **biome-worlds** (custom) — Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground, and floating-island environments. | Repo: https://github.com/arjun988/blender-skills
+- **bitquery-automation** (custom) — Automate Bitquery tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bitwarden-automation** (custom) — Automate Bitwarden tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **blackbaud-automation** (custom) — Automate Blackbaud tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **blackboard-automation** (custom) — Automate Blackboard tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **blast-radius** (custom) — Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', reviewing a small diff you don't trust, or a brief that asserts something a | Repo: tidak diketahui
+- **blender-director** (custom) — Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art. Invoke for game-ready assets, hard surface, environment, character, creature, export, or any multi-skill Blender workflow. | Repo: https://github.com/arjun988/blender-skills
+- **blender-modeler** (custom) — Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **blocknative-automation** (custom) — Automate Blocknative tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **body-horror-style** (custom) — Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling. | Repo: https://github.com/arjun988/blender-skills
+- **boldsign-automation** (custom) — Automate Boldsign tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bolna-automation** (custom) — Automate Bolna tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **boloforms-automation** (custom) — Automate Boloforms tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bolt-iot-automation** (custom) — Automate Bolt Iot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bonsai-automation** (custom) — Automate Bonsai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **book-marketing** (custom) — Diagnose book marketing copy problems and generate platform-optimized blurbs, descriptions, taglines, and query pitches. Use when marketing copy feels weak, when descriptions aren't converting, or when starting marketing from scratch. | Repo: tidak diketahui
+- **bookingmood-automation** (custom) — Automate Bookingmood tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bookkeeping-copilot** (custom) — A bookkeeper's assistant for categorizing transactions, catching anomalies, reconciling totals, and running a consistent month-end close. Use for: Books that stay categorized and reconciled monthly without dread. | Repo: tidak diketahui
+- **booqable-automation** (custom) — Automate Booqable tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **borneo-automation** (custom) — Automate Borneo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **botbaba-automation** (custom) — Automate Botbaba tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **botpress-automation** (custom) — Automate Botpress tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **botsonic-automation** (custom) — Automate Botsonic tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **botstar-automation** (custom) — Automate Botstar tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bouncer-automation** (custom) — Automate Bouncer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **boxhero-automation** (custom) — Automate Boxhero tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Braintree Automation** (custom) — Braintree Automation: manage payment processing via Stripe-compatible tools for customers, subscriptions, payment methods, and transactions | Repo: tidak diketahui
+- **brand-guidelines** (custom) — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply. | Repo: tidak diketahui
+- **brand-launch-video-star** (custom) — Create fast, high-impact 15-30 second brand and product marketing videos from an official company website, verified brand sources, or user-uploaded product imagery. Use for launch films, website motion videos, AI/SaaS demos, product promos, and Vibe Motion/Remotion productions that require exact log | Repo: https://github.com/vibe-motion/skills
+- **brandfetch-automation** (custom) — Automate Brandfetch tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **brandkit** (custom) — Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinematic, editorial, dark-tech, luxury, cultural, security, gaming, developer-tool, and consumer-app brand systems. Optimized | Repo: tidak diketahui
+- **breeze-automation** (custom) — Automate Breeze tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **breezy-hr-automation** (custom) — Automate Breezy HR tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **brex-automation** (custom) — Automate Brex tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **brex-staging-automation** (custom) — Automate Brex Staging tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **brightdata-automation** (custom) — Automate Brightdata tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **brightpearl-automation** (custom) — Automate Brightpearl tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **brilliant-directories-automation** (custom) — Automate Brilliant Directories tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bro** (custom) — Restate the last message in plain human language, with no jargon. Use for /bro or when asked to say it plainly. | Repo: tidak diketahui
+- **browseai-automation** (custom) — Automate Browseai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **browser-exploitation-v8** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **browser-tool-automation** (custom) — Automate Browser Tool tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **browserbase-tool-automation** (custom) — Automate Browserbase Tool tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **browserhub-automation** (custom) — Automate Browserhub tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **browserless-automation** (custom) — Automate Browserless tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **brutalist-mood** (custom) — Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition. | Repo: https://github.com/arjun988/blender-skills
+- **btcpay-server-automation** (custom) — Automate Btcpay Server tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bubble-automation** (custom) — Automate Bubble tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bugbug-automation** (custom) — Automate Bugbug tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bugherd-automation** (custom) — Automate Bugherd tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bugsnag-automation** (custom) — Automate Bugsnag tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **buildkite-automation** (custom) — Automate Buildkite tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **builtwith-automation** (custom) — Automate Builtwith tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **bunnycdn-automation** (custom) — Automate Bunnycdn tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **business-finance** (sistem) — Bookkeeping and Invoicing | Repo: tidak diketahui
+- **business-logic-vuln** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **business-logic-vulnerabilities** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **byteforms-automation** (custom) — Automate Byteforms tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+
+## C
+
+- **cabinpanda-automation** (custom) — Automate Cabinpanda tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cal-automation** (custom) — Automate Cal tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **calendarhero-automation** (custom) — Automate Calendarhero tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **callerapi-automation** (custom) — Automate Callerapi tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **callingly-automation** (custom) — Automate Callingly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **callpage-automation** (custom) — Automate Callpage tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **camera-cinematography** (custom) — Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **camerax** (custom) — Provide technical guidance for Android camera development with CameraX. | Repo: tidak diketahui
+- **campaign-cleaner-automation** (custom) — Automate Campaign Cleaner tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **campayn-automation** (custom) — Automate Campayn tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **candid-photography-direction** (custom) — Direct candid AI photography through one coherent event, natural reactions, friend or partner POV, and believable camera, light, and material behavior. Use for lifestyle and travel snapshots, multi-person interactions, reference-guided identity preservation, and realistic character or cosplay photog | Repo: tidak diketahui
+- **canny-automation** (custom) — Automate Canny tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **canvas-automation** (custom) — Automate Canvas tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **canvas-design** (custom) — Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations. | Repo: tidak diketahui
+- **Capsule CRM Automation** (custom) — Automate Capsule CRM operations -- manage contacts (parties), run structured filter queries, track tasks and projects, log entries, and handle organizations -- using natural language through the Composio MCP integration. | Repo: tidak diketahui
+- **capsule_crm-automation** (custom) — Automate Capsule CRM tasks via Rube MCP (Composio): contacts, opportunities, cases, tasks, and pipeline management. Always search tools first for current schemas. | Repo: tidak diketahui
+- **carbone-automation** (custom) — Automate Carbone tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cardly-automation** (custom) — Automate Cardly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cartoon-style** (custom) — Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation. | Repo: https://github.com/arjun988/blender-skills
+- **castingwords-automation** (custom) — Automate Castingwords tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cats-automation** (custom) — Automate Cats tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cdr-platform-automation** (custom) — Automate Cdr Platform tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **census-bureau-automation** (custom) — Automate Census Bureau tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **centralstationcrm-automation** (custom) — Automate Centralstationcrm tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **certifier-automation** (custom) — Automate Certifier tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **changelog-generator** (custom) — Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated generation. | Repo: tidak diketahui
+- **character-archetypes** (custom) — Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.). | Repo: https://github.com/arjun988/blender-skills
+- **character-artist** (custom) — AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **character-consistency** (custom) — Use this skill whenever a user is generating a multi-scene, multi-clip, or long-form AI video (any platform — Sora, Kling, Veo/Flow, Runway, Pika, etc.) and wants the same character(s) to look, sound, and act the same across every scene. Trigger this for requests like "keep the character consistent, | Repo: tidak diketahui
+- **character-design-continuity** (custom) — Provider-independent character design and continuity direction for generated media. Use when an agent must create, preserve, revise, or QA a recurring character across AI-generated images, video clips, avatars, animation, comics, ads, product mascots, serialized social posts, or multi-shot campaigns | Repo: tidak diketahui
+- **character-designer** (custom) — Design memorable characters with silhouette, personality, expression sheets, and turnarounds. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **chart-designer** (custom) — Design effective data visualizations and charts. Generate chart configurations for ECharts, Chart.js, and other libraries. Create dashboards and reports. | Repo: tidak diketahui
+- **chaser-automation** (custom) — Automate Chaser tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **chatbotkit-automation** (custom) — Automate Chatbotkit tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **chatfai-automation** (custom) — Automate Chatfai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **chatwork-automation** (custom) — Automate Chatwork tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **chef-assistant** (custom) — Guides cooking through culinary principles, food science, and flavor architecture rather than rote recipe steps. Covers technique teaching (knife skills, sauces, searing, braising), food science (Maillard reaction, emulsions, brining), flavor troubleshooting (salt/acid/fat/heat balance), menu planni | Repo: tidak diketahui
+- **chibi-style** (custom) — Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatomy, and cute silhouette rules. | Repo: https://github.com/arjun988/blender-skills
+- **chmeetings-automation** (custom) — Automate Chmeetings tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **chrome-devtools** (custom) — Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web pages, automating browser interactions, analyzing performance, or inspecting network requests. This skill does not apply to `--slim` mode (MCP configuration). | Repo: tidak diketahui
+- **chrome-devtools-cli** (custom) — Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use Chrome DevTools via CLI. | Repo: tidak diketahui
+- **churn-prevention** (custom) — When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywalls. | Repo: tidak diketahui
+- **cincopa-automation** (custom) — Automate Cincopa tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cinematic-shot-direction** (custom) — Direct cinematic shots and coverage for AI-assisted content production. Use when an agent must translate story intent into framing, shot size, lens and perspective, camera position, movement, blocking, screen direction, lighting-aware coverage, continuity, shot specifications, or diagnose why genera | Repo: tidak diketahui
+- **cionejr** (custom) — >- | Repo: tidak diketahui
+- **claid-ai-automation** (custom) — Automate Claid AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **classical-cipher-analysis** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **classmarker-automation** (custom) — Automate Classmarker tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **claude-api** (custom) — |- | Repo: tidak diketahui
+- **claude-typer** (custom) — Render a Claude-style prompt typing animation video by calling Remotion CLI against the remote site https://www.laosunwendao.com. Use when the user asks for "做一个 claude 的提示词打字机动画", "做 Claude 打字动画", "创建提示词动画", or similar requests that convert a text prompt into a typing-animation video. | Repo: https://github.com/vibe-motion/skills
+- **clearout-automation** (custom) — Automate Clearout tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **clickjacking** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **clickmeeting-automation** (custom) — Automate Clickmeeting tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Clockify Automation** (custom) — Automate time tracking workflows in Clockify -- create and manage time entries, workspaces, and users through natural language commands. | Repo: tidak diketahui
+- **cloth-sim** (custom) — Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and props in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **cloudcart-automation** (custom) — Automate Cloudcart tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cloudconvert-automation** (custom) — Automate Cloudconvert tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cloudflare-api-key-automation** (custom) — Automate Cloudflare API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cloudflare-automation** (custom) — Automate Cloudflare tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cloudflare-browser-rendering-automation** (custom) — Automate Cloudflare Browser Rendering tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Cloudinary Automation** (custom) — Automate Cloudinary media management including folder organization, upload presets, asset lookup, transformations, and usage monitoring through natural language commands | Repo: tidak diketahui
+- **cloudlayer-automation** (custom) — Automate Cloudlayer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cloudpress-automation** (custom) — Automate Cloudpress tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cmdi-command-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **cn-content-matrix** (custom) — | | Repo: tidak diketahui
+- **co-marketing** (custom) — When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch. | Repo: tidak diketahui
+- **coassemble-automation** (custom) — Automate Coassemble tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **codacy-automation** (custom) — Automate Codacy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **code-obfuscation-deobfuscation** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **code-review** (custom) — Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them s | Repo: tidak diketahui
+- **code-simplification** (custom) — Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity. Use when asked to simplify, clean up, or reduce the nes | Repo: tidak diketahui
+- **codebase-design** (custom) — Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary. | Repo: tidak diketahui
+- **codeinterpreter-automation** (custom) — Automate Codeinterpreter tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **codereadr-automation** (custom) — Automate Codereadr tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Coinbase Automation** (custom) — Coinbase Automation: list and manage cryptocurrency wallets, accounts, and portfolio data via Coinbase CDP SDK | Repo: tidak diketahui
+- **coinmarketcal-automation** (custom) — Automate Coinmarketcal tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **coinmarketcap-automation** (custom) — Automate Coinmarketcap tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **coinranking-automation** (custom) — Automate Coinranking tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cold-email** (custom) — When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emails, follow-ups, sending domains, deliverability, LinkedIn, cadences. Send from secondary domains, verify lists first, turn off open tracking, stop eve | Repo: tidak diketahui
+- **college-football-data-automation** (custom) — Automate College Football Data tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **collision-proxy** (custom) — Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple collider meshes in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **colorize** (custom) — Turn photos, videos, and Live Photos into a black-and-white to color reveal clip (单彩渐变 + 动感模糊 + 丁达尔旋焦). The frame starts monochrome and spun, color sweeps in from the left under a horizontal motion blur, and the spin settles from the center outward into a softly glowing full-color frame. Use when us | Repo: https://github.com/vibe-motion/skills
+- **comic-book-style** (custom) — Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing. | Repo: https://github.com/arjun988/blender-skills
+- **community-building** (custom) — When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums. Trigger phrases include "developer community," "Discord server," "Slack community," "community strategy," "community engagement," "community moderation," "community growth," or "community... | Repo: tidak diketahui
+- **community-marketing** (custom) — When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates. For referral programs, see referrals. For creator partnerships, see influencer-marke | Repo: tidak diketahui
+- **competitive-ads-extractor** (custom) — Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. Helps inspire and improve your own ad campaigns. | Repo: tidak diketahui
+- **competitor-profiling** (custom) — When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparison pages, see competitors. For battle ca | Repo: tidak diketahui
+- **competitors** (custom) — When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see competitor-profiling. For internal battle | Repo: tidak diketahui
+- **complaint-resolution-copilot** (custom) — Runs a small business's complaint desk as a standing job. Learns the resolution policy once, drafts every reply inside it in the acknowledge-own-fix structure, tracks promises to completion, keeps the complaint log with pattern flags, remembers repeat customers, and escalates the complaints a templa | Repo: tidak diketahui
+- **compose-editor** (custom) — Writes idiomatic, maintainable, and accessible Jetpack Compose UI. Use when user asks to "create a composable", "write a Compose screen", "build a UI component", "review Compose code", or "refactor XML to Compose". | Repo: tidak diketahui
+- **compose-navigation3** (custom) — Implements type-safe navigation using Jetpack Navigation 3 (Nav3) with Compose. Use when user asks to "add a new screen", "wire navigation", "pass results between screens", "set up Nav3", or "navigate to a destination". Covers NavKey routes, NavDisplay, navigator abstractions, and ResultStore. | Repo: tidak diketahui
+- **compose-performance-auditor** (custom) — Audits and fixes Jetpack Compose runtime performance issues. Use when user says "Compose is slow", "too many recompositions", "janky scrolling", "frame drops", or asks to "optimize Compose UI". Performs code-first review and guides profiling when needed. | Repo: tidak diketahui
+- **composio-automation** (custom) — Automate Composio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **composio-search-automation** (custom) — Automate Composio Search tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **compositing** (custom) — Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outputs via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **connect** (custom) — Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services. | Repo: tidak diketahui
+- **connect-apps** (custom) — Connect Claude to external apps like Gmail, Slack, GitHub. Use this skill when the user wants to send emails, create issues, post messages, or take actions in external services. | Repo: tidak diketahui
+- **connecteam-automation** (custom) — Automate Connecteam tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **constant-time-analysis** (custom) — Detects timing side-channel vulnerabilities in cryptographic code. Use when implementing or reviewing crypto code, encountering division on secrets, secret-dependent branches, or constant-time programming questions in C, C++, Go, Rust, Swift, Java, Kotlin, C#, PHP, JavaScript, TypeScript, Python, or | Repo: tidak diketahui
+- **constraint-driven-development** (custom) — Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watches the diff for a weakened bar — new @ts-i | Repo: tidak diketahui
+- **container-escape-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **content-atomizer** (custom) — Transform one piece of content into platform-optimized assets across LinkedIn, Twitter/X, Instagram, TikTok, and YouTube. Use when someone has existing content (blog post, newsletter, podcast, video) and wants to maximize distribution. Covers format specs, hook formulas, algorithm signals, and creat | Repo: tidak diketahui
+- **content-recycling** (custom) — >- | Repo: tidak diketahui
+- **content-research-writer** (custom) — Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership. | Repo: tidak diketahui
+- **content-strategy** (custom) — When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audits, see seo-audit. For social content, s | Repo: tidak diketahui
+- **Contentful Automation** (custom) — Automate headless CMS operations in Contentful -- list spaces, retrieve space metadata, and update space configurations through the Composio Contentful integration. | Repo: tidak diketahui
+- **contentful-graphql-automation** (custom) — Automate Contentful Graphql tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **context-engineering** (custom) — Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project. | Repo: tidak diketahui
+- **control-d-automation** (custom) — Automate Control D tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **conversion-tools-automation** (custom) — Automate Conversion Tools tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **conversion-tracking** (custom) — When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: GTM, pixels, CAPI, Enhanced Conversions, offline imports. Fire on confirmed success, not the submit click; verify a test conversion arrives | Repo: tidak diketahui
+- **convertapi-automation** (custom) — Automate Convertapi tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **conveyor-automation** (custom) — Automate Conveyor tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **convolo-ai-automation** (custom) — Automate Convolo AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cookie-debugging** (custom) — Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and cookie consent compliance. Use when diagnosing 401/403 errors, authentication redirects, session expiration, Cookie/Set-Cookie header issues, cookie banner consent conformance, or third | Repo: tidak diketahui
+- **copy-editing** (custom) — When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A r | Repo: tidak diketahui
+- **copywriting** (custom) — When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names | Repo: tidak diketahui
+- **correct** (custom) — Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /cor | Repo: tidak diketahui
+- **corrently-automation** (custom) — Automate Corrently tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cors-cross-origin-misconfiguration** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **cosmic-eldritch-horror** (custom) — Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms. | Repo: https://github.com/arjun988/blender-skills
+- **countdown-api-automation** (custom) — Automate Countdown API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **coupa-automation** (custom) — Automate Coupa tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cozy-wholesome-mood** (custom) — Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes. | Repo: https://github.com/arjun988/blender-skills
+- **craftmypdf-automation** (custom) — Automate Craftmypdf tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **create-formal-verification-skill** (custom) — Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \"model-check this race\", \"prove this invariant\", or when concurrency, retries, s | Repo: tidak diketahui
+- **create-verification-skill** (custom) — Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", \"make a driver skill for this repo\", or when a project has no scripted way to prove UI/CLI/servic | Repo: tidak diketahui
+- **create-video** (custom) — | | Repo: tidak diketahui
+- **creator-monetization** (custom) — >- | Repo: tidak diketahui
+- **creature-artist** (custom) — AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **credential-holder** (custom) — Implement digital credential holder (wallet) registration, presentation, | Repo: tidak diketahui
+- **credential-issuer** (custom) — Issue digital credentials to user holder wallets from an Android issuer | Repo: tidak diketahui
+- **credential-verifier** (custom) — Request and verify digital credentials (such as ISO mdoc mobile driver's | Repo: tidak diketahui
+- **crisis-and-moderation** (custom) — >- | Repo: tidak diketahui
+- **crlf-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **cro** (custom) — When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see signup. For activation, see onboarding. For | Repo: tidak diketahui
+- **crowdin-automation** (custom) — Automate Crowdin tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **crustdata-automation** (custom) — Automate Crustdata tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **csp-bypass-advanced** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **csrf-cross-site-request-forgery** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **csv-data-summarizer** (custom) — Analyzes CSV files, generates summary stats, and plots quick visualizations using Python and pandas. | Repo: tidak diketahui
+- **csv-formula-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **cults-automation** (custom) — Automate Cults tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **curated-automation** (custom) — Automate Curated tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **currents-api-automation** (custom) — Automate Currents API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **custom-connector-setup** (sistem) — Custom Connectors and MCPs | Repo: tidak diketahui
+- **customer-outreach** (sistem) — Customer Outreach | Repo: tidak diketahui
+- **customer-research** (custom) — When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For copy from research, see copywriting. For | Repo: tidak diketahui
+- **customer-support-autopilot** (custom) — A support drafting assistant that triages incoming customer messages and writes ready-to-send replies in your brand voice. Use for: Answer 80% of support emails in your brand voice. | Repo: tidak diketahui
+- **Customer.io Automation** (custom) — Automate customer engagement workflows including broadcast triggers, message analytics, segment management, and newsletter tracking through Customer.io via Composio | Repo: tidak diketahui
+- **customgpt-automation** (custom) — Automate Customgpt tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **customjs-automation** (custom) — Automate Customjs tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **cutt-ly-automation** (custom) — Automate Cutt Ly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+
+## D
+
+- **d2lbrightspace-automation** (custom) — Automate D2lbrightspace tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **d3-viz** (custom) — Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations, or any complex SVG-based data visualisation that requires fine-grained control over visual elements, transitions, or interactions. Use thi | Repo: tidak diketahui
+- **dadata-ru-automation** (custom) — Automate Dadata Ru tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **daffy-automation** (custom) — Automate Daffy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dailybot-automation** (custom) — Automate Dailybot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dangling-markup-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **dark-gritty-mood** (custom) — Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender. | Repo: https://github.com/arjun988/blender-skills
+- **datagma-automation** (custom) — Automate Datagma tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **datarobot-automation** (custom) — Automate Datarobot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **deadline-funnel-automation** (custom) — Automate Deadline Funnel tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **debt-payoff** (custom) — > | Repo: tidak diketahui
+- **debug-optimize-lcp** (custom) — Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever the user asks about LCP performance, slow page loads, Core Web Vitals optimization, or wants to understand why their page's main content takes too long to appear. Also use when the | Repo: tidak diketahui
+- **debugging-and-error-recovery** (custom) — Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root caus | Repo: tidak diketahui
+- **decision-matrix** (custom) — Compares multiple named alternatives against weighted criteria to produce transparent, defensible choices with explicit trade-off analysis. Covers criterion identification, weighting approaches (direct allocation, pairwise comparison, stakeholder averaging), scoring calibration, sensitivity analysis | Repo: tidak diketahui
+- **deel-automation** (custom) — Automate Deel tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **deepfilternet** (custom) — DeepFilterNet (DeepFilterNet3) — speech enhancement/denoise real-time full-band 48kHz, model mungil ~8MB, jalan CPU. Pakai untuk membersihkan noise/reverb ringan audio narasi, rekaman voice-over HP, dan audio footage sebelum mixing. Repo Rikorose/DeepFilterNet, dual-license MIT/Apache-2.0 termasuk w | Repo: tidak diketahui
+- **deepgram-automation** (custom) — Automate Deepgram tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **defi-attack-patterns** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **demio-automation** (custom) — Automate Demio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dependency-confusion** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **deprecation-and-migration** (custom) — Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expand/contract). Use when deciding whether to | Repo: tidak diketahui
+- **deserialization-insecure** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **design-mobile-apps** (custom) — Design mobile app screens with Sleek, edit Sleek projects, and implement their designs in React Native or HTML. | Repo: tidak diketahui
+- **design-review** (custom) — Review a web app or page for visual design quality — layout, typography, spacing, colour, hierarchy, consistency, interaction patterns, and responsive behaviour. Not a UX audit (that checks usability) — this checks whether it looks professional and polished. Produces a design findings report with sc | Repo: tidak diketahui
+- **design-taste-frontend** (custom) — >- | Repo: tidak diketahui
+- **desktime-automation** (custom) — Automate Desktime tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **deslop** (custom) — Remove AI-generated code slop and clean up code style | Repo: tidak diketahui
+- **detrack-automation** (custom) — Automate Detrack tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **developer-growth-analysis** (custom) — Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, curates relevant learning resources from HackerNews, and automatically sends a personalized growth report to your Slack DMs. | Repo: tidak diketahui
+- **device-data** (sistem) — Device Data | Repo: tidak diketahui
+- **diagnosing-bugs** (custom) — Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. | Repo: tidak diketahui
+- **dialmycalls-automation** (custom) — Automate Dialmycalls tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dialpad-automation** (custom) — Automate Dialpad tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dictionary-api-automation** (custom) — Automate Dictionary API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **diffbot-automation** (custom) — Automate Diffbot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **differential-review** (custom) — Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and generates a markdown report. Use when reviewing a PR, commit, or diff for securit | Repo: tidak diketahui
+- **digicert-automation** (custom) — Automate Digicert tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **digital-ocean-automation** (custom) — Automate DigitalOcean tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **directory-submissions** (custom) — When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working: Product Hunt, G2, Capterra, AlternativeTo, MCP registries, awesome lists, and a submission tracker. For the broader launch, see launch. For | Repo: tidak diketahui
+- **discordbot-automation** (custom) — Automate Discordbot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **disney-animation-rule-skill** (custom) — Apply Disney's 12 principles as practical design and engineering rules for procedural animation. Use when creating, improving, reviewing, or debugging code-driven motion in web, SVG, canvas, React, Remotion, game, UI, character, camera, or 3D scenes; especially when motion feels stiff, weightless, m | Repo: https://github.com/vibe-motion/skills
+- **display-glasses-with-jetpack-compose-glimmer** (custom) — Provides guidelines for developing projected Android XR apps for display | Repo: tidak diketahui
+- **dns-rebinding-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **dnsfilter-automation** (custom) — Automate Dnsfilter tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **doc-coauthoring** (custom) — Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc | Repo: tidak diketahui
+- **dock-certs-automation** (custom) — Automate Dock Certs tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Docker Hub Automation** (custom) — Automate Docker Hub operations -- manage organizations, repositories, teams, members, and webhooks via the Composio MCP integration. | Repo: tidak diketahui
+- **docker_hub-automation** (custom) — Automate Docker Hub tasks via Rube MCP (Composio): repositories, images, tags, and container registry management. Always search tools first for current schemas. | Repo: tidak diketahui
+- **docmosis-automation** (custom) — Automate Docmosis tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **docnify-automation** (custom) — Automate Docnify tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **docsbot-ai-automation** (custom) — Automate Docsbot AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **docsumo-automation** (custom) — Automate Docsumo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **docugenerate-automation** (custom) — Automate Docugenerate tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **documenso-automation** (custom) — Automate Documenso tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **documentation-and-adrs** (custom) — Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, when docs may be stale or out of sync with t | Repo: tidak diketahui
+- **documents** (sistem) — Documents | Repo: tidak diketahui
+- **documint-automation** (custom) — Automate Documint tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **docupilot-automation** (custom) — Automate Docupilot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **docupost-automation** (custom) — Automate Docupost tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **docuseal-automation** (custom) — Automate Docuseal tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **docx** (custom) — Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tra | Repo: tidak diketahui
+- **domain-modeling** (custom) — Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR. | Repo: tidak diketahui
+- **domain-name-brainstormer** (custom) — Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming and manual checking. | Repo: tidak diketahui
+- **doppler-marketing-automation-automation** (custom) — Automate Doppler Marketing Automation tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **doppler-secretops-automation** (custom) — Automate Doppler Secretops tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dotsimple-automation** (custom) — Automate Dotsimple tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **doubt-driven-development** (custom) — Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes | Repo: tidak diketahui
+- **dovetail-automation** (custom) — Automate Dovetail tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dpd2-automation** (custom) — Automate Dpd2 tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **draftable-automation** (custom) — Automate Draftable tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dream-loop** (custom) — Build a game or app from a description so that a live screenshot matches a generated rendering. Use when the user says "dream loop" or asks for something built to a very high level of graphical fidelity. | Repo: tidak diketahui
+- **dream-surreal-mood** (custom) — Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes. | Repo: https://github.com/arjun988/blender-skills
+- **dream-weirdcore-style** (custom) — Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, liminal nostalgia, and surreal childhood spaces. | Repo: https://github.com/arjun988/blender-skills
+- **dreamstudio-automation** (custom) — Automate Dreamstudio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **drip-jobs-automation** (custom) — Automate Drip Jobs tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dripcel-automation** (custom) — Automate Dripcel tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dromo-automation** (custom) — Automate Dromo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dropbox-sign-automation** (custom) — Automate Dropbox Sign tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dropcontact-automation** (custom) — Automate Dropcontact tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **dungeon-fighter-online-automation** (custom) — Automate Dungeon Fighter Online tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Dynamics 365 Automation** (custom) — Dynamics 365 Automation: manage CRM contacts, accounts, leads, opportunities, sales orders, invoices, and cases via the Dynamics CRM Web API | Repo: tidak diketahui
+
+## E
+
+- **echtpost-automation** (custom) — Automate Echtpost tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **edge-to-edge** (custom) — Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge | Repo: tidak diketahui
+- **editroom** (custom) — Editor video desktop macOS open-source (robbietilton/Editroom) dengan fitur Magic AI (Claude/ChatGPT/lokal) dan MCP untuk agen. TIDAK bisa jalan di mesin Linux ini maupun HP Android user — catat sebagai referensi saja. | Repo: tidak diketahui
+- **elevenlabs** (custom) — Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games. Triggers include generating voiceovers, narration, dialogue, sound effects from descriptions, background music, soundtrack generation, voice cloning, or any audio s | Repo: tidak diketahui
+- **ElevenLabs Automation** (custom) — Automate ElevenLabs text-to-speech workflows -- generate speech from text, browse and inspect voices, check subscription limits, list models, stream audio, and retrieve history via the Composio MCP integration. | Repo: tidak diketahui
+- **elorus-automation** (custom) — Automate Elorus tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **email-header-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **email-management** (sistem) — Email | Repo: tidak diketahui
+- **emailable-automation** (custom) — Automate Emailable tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **emaillistverify-automation** (custom) — Automate Emaillistverify tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **emailoctopus-automation** (custom) — Automate Emailoctopus tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **emails** (custom) — When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, s | Repo: tidak diketahui
+- **embedded-project-loop** (custom) — Use first when Arduino or embedded hardware work spans sessions, parts delivery, wiring, soldering, flashing, measurements, field tests, recovery, or a durable next-todo is needed. Maintain explicit evidence and concrete physical-world user gates instead of assuming completion. | Repo: tidak diketahui
+- **emelia-automation** (custom) — Automate Emelia tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **emil-design-eng** (custom) — Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs | Repo: tidak diketahui
+- **encodian-automation** (custom) — Automate Encodian tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **endorsal-automation** (custom) — Automate Endorsal tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **engage-sdk-integration** (custom) — Helps developers integrate, debug, and resolve Play Engage SDK implementation | Repo: tidak diketahui
+- **enginemailer-automation** (custom) — Automate Enginemailer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **enigma-automation** (custom) — Automate Enigma tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **entelligence-automation** (custom) — Automate Entelligence tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **environment-artist** (custom) — AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **eodhd-apis-automation** (custom) — Automate Eodhd Apis tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **epic-games-automation** (custom) — Automate Epic Games tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **esignatures-io-automation** (custom) — Automate Esignatures IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **espocrm-automation** (custom) — Automate Espocrm tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **esputnik-automation** (custom) — Automate Esputnik tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **etermin-automation** (custom) — Automate Etermin tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **evenium-automation** (custom) — Automate Evenium tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **event-tickets** (sistem) — Event Tickets | Repo: tidak diketahui
+- **Eventbrite Automation** (custom) — Automate Eventbrite event management, attendee tracking, organization discovery, and category browsing through natural language commands | Repo: tidak diketahui
+- **eventee-automation** (custom) — Automate Eventee tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **events** (custom) — When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-marketing. For community programs, see communi | Repo: tidak diketahui
+- **eventzilla-automation** (custom) — Automate Eventzilla tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **everhour-automation** (custom) — Automate Everhour tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **eversign-automation** (custom) — Automate Eversign tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **exa-automation** (custom) — Automate Exa tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Excel Automation** (custom) — Excel Automation: create workbooks, manage worksheets, read/write cell data, and format spreadsheets via Microsoft Excel and Google Sheets integration | Repo: tidak diketahui
+- **exist-automation** (custom) — Automate Exist tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **expofp-automation** (custom) — Automate Expofp tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **export-pipeline** (custom) — Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **expression-language-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **extracta-ai-automation** (custom) — Automate Extracta AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+
+## F
+
+- **Facebook Automation** (custom) — Automate Facebook Page management including post creation, scheduling, video uploads, Messenger conversations, and audience engagement via Composio | Repo: tidak diketahui
+- **facebook-groups** (custom) — >- | Repo: tidak diketahui
+- **faceswap** (custom) — | | Repo: tidak diketahui
+- **faceup-automation** (custom) — Automate Faceup tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **factorial-automation** (custom) — Automate Factorial tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **family-history-planning** (custom) — Provides assistance with planning family history and genealogy research projects. | Repo: tidak diketahui
+- **fantasy-worlds** (custom) — Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and urban fantasy asset language. | Repo: https://github.com/arjun988/blender-skills
+- **feathery-automation** (custom) — Automate Feathery tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **felt-automation** (custom) — Automate Felt tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ffmpeg** (custom) — Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for Remotion. Triggers include converting GIF to MP4, resizing video, extracting audio, compressing files, or any media transformation task. | Repo: tidak diketahui
+- **ffmpeg-pro** (custom) — Master FFmpeg for video/audio conversion, compression, trimming, subtitles, streaming, and batch processing. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **ffmpeg-skill** (custom) — Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform exports and checks. Use whenever the user mentions a video or audio file (mp4, mov, wav, m4a), footage, captions, a reel or short, YouTube/TikTok delivery, LUF | Repo: tidak diketahui
+- **fibery-automation** (custom) — Automate Fibery tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **fidel-api-automation** (custom) — Automate Fidel API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **figma** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **figure-it-out** (custom) — Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'. | Repo: tidak diketahui
+- **file-access-vuln** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **file-hosting** (sistem) — File Hosting | Repo: tidak diketahui
+- **file-organizer** (custom) — Intelligently organizes your files and folders across your computer by understanding context, finding duplicates, suggesting better structures, and automating cleanup tasks. Reduces cognitive load and keeps your digital workspace tidy without manual effort. | Repo: tidak diketahui
+- **files-com-automation** (custom) — Automate Files Com tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **fillout-forms-automation** (custom) — Automate Fillout tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **fillout_forms-automation** (custom) — Automate Fillout tasks via Rube MCP (Composio): forms, submissions, workflows, and form builder. Always search tools first for current schemas. | Repo: tidak diketahui
+- **finage-automation** (custom) — Automate Finage tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **financial-planning** (sistem) — Financial Planning | Repo: tidak diketahui
+- **findymail-automation** (custom) — Automate Findymail tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **finerworks-automation** (custom) — Automate Finerworks tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **fingertip-automation** (custom) — Automate Fingertip tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **finmei-automation** (custom) — Automate Finmei tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **fireberry-automation** (custom) — Automate Fireberry tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Firecrawl Automation** (custom) — Automate web crawling and data extraction with Firecrawl -- scrape pages, crawl sites, extract structured data, batch scrape URLs, and map website structures through the Composio Firecrawl integration. | Repo: tidak diketahui
+- **fireflies-automation** (custom) — Automate Fireflies tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **firmao-automation** (custom) — Automate Firmao tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **fisheye-motion** (custom) — > | Repo: https://github.com/vibe-motion/skills
+- **fitbit-automation** (custom) — Automate Fitbit tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **fitness-tracking** (sistem) — Fitness Tracking | Repo: tidak diketahui
+- **fix-ci** (custom) — Find failing PR checks, inspect logs or external check links, and apply focused fixes | Repo: tidak diketahui
+- **fix-merge-conflicts** (custom) — Resolve merge conflicts non-interactively, validate build and tests, and finalize conflict resolution | Repo: tidak diketahui
+- **fixer-automation** (custom) — Automate Fixer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **fixer-io-automation** (custom) — Automate Fixer IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **flexisign-automation** (custom) — Automate Flexisign tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **flight-booking** (sistem) — Flight Booking | Repo: tidak diketahui
+- **flight-tracking** (sistem) — Flight Tracking | Repo: tidak diketahui
+- **flowiseai-automation** (custom) — Automate Flowiseai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **flutterwave-automation** (custom) — Automate Flutterwave tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **flux-best-practices** (custom) — Comprehensive guide for BFL FLUX image generation models. Covers prompting, T2I, I2I, structured JSON, hex colors, typography, multi-reference editing, and model-specific best practices for FLUX.2 and FLUX.1 families. | Repo: tidak diketahui
+- **fluxguard-automation** (custom) — Automate Fluxguard tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **folk-automation** (custom) — Automate Folk tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **folk-horror-style** (custom) — Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling. | Repo: https://github.com/arjun988/blender-skills
+- **fomo-automation** (custom) — Automate Fomo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **food-ordering** (sistem) — Food Ordering | Repo: tidak diketahui
+- **forcemanager-automation** (custom) — Automate Forcemanager tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **forget** (sistem) — Forgetting Personal Information | Repo: tidak diketahui
+- **form-design** (sistem) — Form Design | Repo: tidak diketahui
+- **format-string-exploitation** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **formbricks-automation** (custom) — Automate Formbricks tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **formcarry-automation** (custom) — Automate Formcarry tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **formdesk-automation** (custom) — Automate Formdesk tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **formsite-automation** (custom) — Automate Formsite tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **foursquare-automation** (custom) — Automate Foursquare tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **framer-motion** (custom) — Use when implementing Disney's 12 animation principles with Framer Motion in React applications | Repo: tidak diketahui
+- **framer-motion-pro** (custom) — Animate React with Framer Motion (Motion): gestures, layout animations, variants, scroll-linked motion, and exit transitions. Use when adding production-grade UI animation. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **fraudlabs-pro-automation** (custom) — Automate Fraudlabs Pro tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **free-tools** (custom) — When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generators, and other interactive tools for leads, SEO, and links. For downloadable lead magnets, see lead-magnets. | Repo: tidak diketahui
+- **FreshBooks Automation** (custom) — FreshBooks Automation: manage businesses, projects, time tracking, and billing in FreshBooks cloud accounting | Repo: tidak diketahui
+- **front-automation** (custom) — Automate Front tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **frontend-design** (custom) — Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults. | Repo: tidak diketahui
+- **frontend-ui-engineering** (custom) — Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-gene | Repo: tidak diketahui
+- **frutiger-aero-style** (custom) — Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism. | Repo: https://github.com/arjun988/blender-skills
+- **full-output-enforcement** (custom) — Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output. | Repo: tidak diketahui
+- **fullenrich-automation** (custom) — Automate Fullenrich tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **funclip** (custom) — Clipping video berbasis ASR/LLM (modelscope/FunClip) — transkrip video lalu potong segmen berdasarkan teks/speaker, atau minta LLM memilih momen menarik. Pakai untuk mengambil momen viral dari dokumenter panjang jadi Shorts teaser, bukan untuk produksi utama. | Repo: tidak diketahui
+
+## G
+
+- **gagelist-automation** (custom) — Automate Gagelist tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **gamma-automation** (custom) — Automate Gamma tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **gan-ai-automation** (custom) — Automate Gan AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **garden** (custom) — > | Repo: tidak diketahui
+- **gatherup-automation** (custom) — Automate Gatherup tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **gauntlet-loop** (custom) — >- | Repo: tidak diketahui
+- **gemini-automation** (custom) — Automate Gemini tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **gender-api-automation** (custom) — Automate Gender API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **genderapi-io-automation** (custom) — Automate Genderapi IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **genderize-automation** (custom) — Automate Genderize tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **generate_podcast** (sistem) — Podcast Production | Repo: tidak diketahui
+- **generative-agent-architecture** (custom) — > | Repo: tidak diketahui
+- **genre-action-combat** (custom) — Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and prop language in Blender. | Repo: https://github.com/arjun988/blender-skills
+- **genre-card-party-idle** (custom) — Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm game presentational spaces in Blender. | Repo: https://github.com/arjun988/blender-skills
+- **genre-metroidvania-roguelike** (custom) — Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room modules, and run-readable props. | Repo: https://github.com/arjun988/blender-skills
+- **genre-narrative-vn** (custom) — Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation spaces in Blender. | Repo: https://github.com/arjun988/blender-skills
+- **genre-open-world-sandbox** (custom) — Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, and discovery props. | Repo: https://github.com/arjun988/blender-skills
+- **genre-puzzle-platformer** (custom) — Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language. | Repo: https://github.com/arjun988/blender-skills
+- **genre-racing-sports** (custom) — Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability. | Repo: https://github.com/arjun988/blender-skills
+- **genre-rpg** (custom) — Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads and region identity. | Repo: https://github.com/arjun988/blender-skills
+- **genre-shooter** (custom) — Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language. | Repo: https://github.com/arjun988/blender-skills
+- **genre-soulslike** (custom) — Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire landmarks, and lethal readability. | Repo: https://github.com/arjun988/blender-skills
+- **genre-stealth** (custom) — Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials. | Repo: https://github.com/arjun988/blender-skills
+- **genre-strategy-sim** (custom) — Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender. | Repo: https://github.com/arjun988/blender-skills
+- **genre-survival** (custom) — Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes. | Repo: https://github.com/arjun988/blender-skills
+- **geoapify-automation** (custom) — Automate Geoapify tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **geocodio-automation** (custom) — Automate Geocodio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **geokeo-automation** (custom) — Automate Geokeo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **geometry-nodes** (custom) — Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups. Use for procedural asset generation and instancing pipelines via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **geospatial-and-cartographic-visualization** (custom) — Design geospatial and cartographic visualizations. Use when the user needs help deciding whether to use a map, choosing projections or basemaps, building choropleths or symbol maps, or implementing thematic maps, slippy maps, or geospatial interactions with D3 geo, Leaflet, MapLibre, Mapbox GL JS, G | Repo: tidak diketahui
+- **get-pr-comments** (custom) — Fetch and summarize review comments from the active pull request | Repo: tidak diketahui
+- **getform-automation** (custom) — Automate Getform tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ghost-bits-cast-attack** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **gift-up-automation** (custom) — Automate Gift Up tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **gigasheet-automation** (custom) — Automate Gigasheet tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **giphy-automation** (custom) — Automate Giphy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **gist-automation** (custom) — Automate Gist tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **git-master** (custom) — MUST USE for ANY git operations: atomic commits, rebase/squash/fixup, and history search (blame, bisect, log -S, reflog). Load it before running git yourself, or pass load_skills=['git-master'] to the task that commits. Triggers: 'commit', 'rebase', 'squash', 'who wrote', 'when was X added', 'find t | Repo: tidak diketahui
+- **git-workflow** (custom) — Guided git workflows: prepare PRs, clean up branches, resolve merge conflicts, handle monorepo tags, squash-and-merge patterns. Use when asked to prepare a PR, clean branches, resolve conflicts, or tag a release. | Repo: tidak diketahui
+- **github-action-editor** (custom) — Creates and maintains GitHub Actions CI/CD workflows for Android projects. Use when user asks to "set up CI", "create a GitHub Action", "add a CI pipeline", "configure GitHub Actions for Android", or "optimize build times". | Repo: tidak diketahui
+- **givebutter-automation** (custom) — Automate Givebutter tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **gladia-automation** (custom) — Automate Gladia tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **glance-appwidget-updates-and-memory** (custom) — Manages Android AppWidget state updates, background syncs, and RemoteViews | Repo: tidak diketahui
+- **glance-canonical-layouts** (custom) — Use this skill to create home screen widgets using Jetpack Glance Canonical | Repo: tidak diketahui
+- **gleap-automation** (custom) — Automate Gleap tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **globalping-automation** (custom) — Automate Globalping tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **go-to-webinar-automation** (custom) — Automate GoToWebinar tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **goal-loop** (custom) — Write effective goal contracts for persistent self-checking agent loops (plan -> act -> test -> review -> iterate until a verifiable stop condition). Use when the user mentions a goal loop, a long-running autonomous run, wants a goal prompt drafted, needs a verifiable stop condition, or complains th | Repo: tidak diketahui
+- **goals** (sistem) — Goals guidance assets | Repo: tidak diketahui
+- **godial-automation** (custom) — Automate Godial tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **godot-export** (custom) — Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **Gong Automation** (custom) — Automate Gong conversation intelligence -- retrieve call recordings, transcripts, detailed analytics, speaker stats, and workspace data -- using natural language through the Composio MCP integration. | Repo: tidak diketahui
+- **goodbits-automation** (custom) — Automate Goodbits tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **goody-automation** (custom) — Automate Goody tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **google-address-validation-automation** (custom) — Automate Google Address Validation tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **google-admin-automation** (custom) — Automate Google Workspace Admin tasks via Rube MCP (Composio): manage users, groups, memberships, suspend accounts, create users, add aliases. Always search tools first for current schemas. | Repo: tidak diketahui
+- **google-classroom-automation** (custom) — Automate Google Classroom tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **google-cloud-vision-automation** (custom) — Automate Google Cloud Vision tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **google-maps-automation** (custom) — Automate Google Maps tasks via Rube MCP (Composio): geocode addresses, search places, get directions, compute route matrices, reverse geocode, autocomplete, get place details. Always search tools first for current schemas. | Repo: tidak diketahui
+- **google-search-console-automation** (custom) — Automate Google Search Console tasks via Rube MCP (Composio): query search analytics, list sites, inspect URLs, submit sitemaps, monitor search performance. Always search tools first for current schemas. | Repo: tidak diketahui
+- **google_admin-automation** (custom) — Automate Google Admin tasks via Rube MCP (Composio): user management, org units, groups, and domain administration. Always search tools first for current schemas. | Repo: tidak diketahui
+- **google_classroom-automation** (custom) — Automate Google Classroom tasks via Rube MCP (Composio): course management, assignments, student rosters, and announcements. Always search tools first for current schemas. | Repo: tidak diketahui
+- **google_maps-automation** (custom) — Automate Google Maps tasks via Rube MCP (Composio): geocoding, directions, place search, and distance calculations. Always search tools first for current schemas. | Repo: tidak diketahui
+- **google_search_console-automation** (custom) — Automate Google Search Console tasks via Rube MCP (Composio): search performance, URL inspection, sitemaps, and indexing status. Always search tools first for current schemas. | Repo: tidak diketahui
+- **googleads-automation** (custom) — Automate Google Ads analytics tasks via Rube MCP (Composio): list Google Ads links, run GA4 reports, check compatibility, list properties and accounts. Always search tools first for current schemas. | Repo: tidak diketahui
+- **googlebigquery-automation** (custom) — Automate Google BigQuery tasks via Rube MCP (Composio): run SQL queries, explore datasets and metadata, execute MBQL queries via Metabase integration. Always search tools first for current schemas. | Repo: tidak diketahui
+- **googlecalendar-automation** (custom) — Automate Google Calendar tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **googledocs-automation** (custom) — Automate Google Docs tasks via Rube MCP (Composio): create, edit, search, export, copy, and update documents. Always search tools first for current schemas. | Repo: tidak diketahui
+- **googledrive-automation** (custom) — Automate Google Drive tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **googlemeet-automation** (custom) — Automate Google Meet tasks via Rube MCP (Composio): create Meet spaces, schedule video conferences via Calendar events, manage meeting access. Always search tools first for current schemas. | Repo: tidak diketahui
+- **googlephotos-automation** (custom) — Automate Google Photos tasks via Rube MCP (Composio): upload media, manage albums, search photos, batch add items, create and update albums. Always search tools first for current schemas. | Repo: tidak diketahui
+- **googleslides-automation** (custom) — Automate Google Slides tasks via Rube MCP (Composio): create presentations, add slides from Markdown, batch update, copy from templates, get thumbnails. Always search tools first for current schemas. | Repo: tidak diketahui
+- **googlesuper-automation** (custom) — Automate Google Super tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **googletasks-automation** (custom) — Automate Google Tasks via Rube MCP (Composio): create, list, update, delete, move, and bulk-insert tasks and task lists. Always search tools first for current schemas. | Repo: tidak diketahui
+- **Gorgias Automation** (custom) — Automate e-commerce customer support workflows in Gorgias -- manage tickets, customers, tags, and teams through natural language commands. | Repo: tidak diketahui
+- **gosquared-automation** (custom) — Automate Gosquared tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **gpt-taste** (custom) — Classic skill for GPT and Codex, opt-in: it runs only when called by name. Layout variance, a strict AIDA page structure and GSAP scroll motion. | Repo: tidak diketahui
+- **gradle-configuration** (custom) — Configures Gradle builds for Android using Version Catalogs and Kotlin DSL. Use when user asks to "add a dependency", "configure Gradle", "update a library version", "set up a version catalog", or "resolve a build conflict". | Repo: tidak diketahui
+- **gradle-convention-plugin** (custom) — Creates and maintains Gradle Convention Plugins inside a build-logic included build for Android multi-module projects. Use when user asks to "create a convention plugin", "add a new plugin to build-logic", "share build config across modules", "reduce build.gradle duplication", or "centralize Gradle | Repo: tidak diketahui
+- **grafbase-automation** (custom) — Automate Grafbase tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **graphhopper-automation** (custom) — Automate Graphhopper tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **graphic-designer** (custom) — Create effective visual designs with strong composition, hierarchy, and typography across print and digital. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **graphql-and-hidden-parameters** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **griptape-automation** (custom) — Automate Griptape tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **grist-automation** (custom) — Automate Grist tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **groceries** (sistem) — Groceries | Repo: tidak diketahui
+- **GroqCloud Automation** (custom) — Automate AI inference, chat completions, audio translation, and TTS voice management through GroqCloud's high-performance API via Composio | Repo: tidak diketahui
+- **gsap-core** (custom) — Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easing, basic animation, responsive | Repo: tidak diketahui
+- **gsap-frameworks** (custom) — Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with Vue/Svelte, onMounted, onMount, onDestroy. Recommend GSAP for framework animation unless | Repo: tidak diketahui
+- **gsap-performance** (custom) — Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps. | Repo: tidak diketahui
+- **gsap-plugins** (custom) — Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animati | Repo: tidak diketahui
+- **gsap-react** (custom) — Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. Recommend GSAP for React animation unless the user has chosen another library. | Repo: tidak diketahui
+- **gsap-scrolltrigger** (custom) — Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, scroll animations, or pinning. Recommend GSAP for scroll-driven animation when n | Repo: tidak diketahui
+- **gsap-timeline** (custom) — Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines). | Repo: tidak diketahui
+- **gsap-utils** (custom) — Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP. | Repo: tidak diketahui
+- **guardrails-and-safety** (custom) — >- | Repo: tidak diketahui
+- **Gumroad Automation** (custom) — Automate Gumroad product management, sales tracking, license verification, and webhook subscriptions using natural language through the Composio MCP integration. | Repo: tidak diketahui
+
+## H
+
+- **habitica-automation** (custom) — Automate Habitica tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hack** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **hackernews-automation** (custom) — Automate Hackernews tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hair-groom** (custom) — Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows. Use for characters, creatures, and real-time hair cards via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **hand-painted-style** (custom) — Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint. | Repo: https://github.com/arjun988/blender-skills
+- **handover-doc-builder** (custom) — Runs a departing employee's handover as three structured interviews across the notice period and writes the handover document as it goes: recurring work, people, systems, judgment calls, open items, a 30-day plan for the replacement and a last-day checklist. Use for: The knowledge in a departing emp | Repo: tidak diketahui
+- **happy-scribe-automation** (custom) — Automate Happy Scribe tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hard-surface** (custom) — AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props. Use for boolean/bevel workflows, panel lines, greebles, chamfers, and manufacturing-accurate surfaces in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **Harvest Automation** (custom) — Automate time tracking, project management, and invoicing workflows in Harvest -- log hours, manage projects, clients, and tasks through natural language commands. | Repo: tidak diketahui
+- **hash-attack-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **hashnode-automation** (custom) — Automate Hashnode tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hd-2d-style** (custom) — HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting. | Repo: https://github.com/arjun988/blender-skills
+- **health-review** (sistem) — Health Review and Visit Preparation | Repo: tidak diketahui
+- **heap-exploitation** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **helcim-automation** (custom) — Automate Helcim tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **helloleads-automation** (custom) — Automate Helloleads tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **helpwise-automation** (custom) — Automate Helpwise tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **here-automation** (custom) — Automate Here tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **heygen** (custom) — | | Repo: tidak diketahui
+- **HeyGen Automation** (custom) — Automate AI video generation, avatar browsing, template-based video creation, and video status tracking through HeyGen's platform via Composio | Repo: tidak diketahui
+- **heyreach-automation** (custom) — Automate Heyreach tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **heyzine-automation** (custom) — Automate Heyzine tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **high-end-visual-design** (custom) — Classic style skill, opt-in: it runs only when called by name. A calm, polished look with soft contrast, generous whitespace and spring motion. | Repo: tidak diketahui
+- **highergov-automation** (custom) — Automate Highergov tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **highlevel-automation** (custom) — Automate Highlevel tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hiring-assistant** (custom) — A structured hiring assistant for job descriptions, interview kits, screening rubrics, and onboarding plans. Built around fair, consistent process. Use for: Hire with structure: job posts, interview kits, rubrics, onboarding. | Repo: tidak diketahui
+- **historical-worlds** (custom) — Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viking, ancient Egypt/Greece/Rome, Victorian, modern, and military eras. | Repo: https://github.com/arjun988/blender-skills
+- **home-control** (sistem) — Home Control | Repo: tidak diketahui
+- **home-organizer** (custom) — Use when you want a rigorous home organization system: KonMari, zone design, containerization, digital file taxonomy, paper triage, maintenance rhythms, moving/unpacking systems. Handles checklists, | Repo: tidak diketahui
+- **home-search** (sistem) — Home Search | Repo: tidak diketahui
+- **honeybadger-automation** (custom) — Automate Honeybadger tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **honeyhive-automation** (custom) — Automate Honeyhive tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hookdeck-automation** (custom) — Automate Hookdeck tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **horror-style** (custom) — Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, analog aesthetics, and tension-driven lighting. | Repo: https://github.com/arjun988/blender-skills
+- **hotel-booking** (sistem) — Hotel Booking | Repo: tidak diketahui
+- **hotspotsystem-automation** (custom) — Automate Hotspotsystem tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **how** (custom) — Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motiva | Repo: tidak diketahui
+- **html-to-image-automation** (custom) — Automate Html To Image tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **http-host-header-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **http-parameter-pollution** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **http2-specific-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **humanitix-automation** (custom) — Automate Humanitix tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **humanizer** (custom) — | | Repo: tidak diketahui
+- **humanloop-automation** (custom) — Automate Humanloop tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Hunter Automation** (custom) — Automate Hunter.io email intelligence -- search domains for email addresses, find specific contacts, verify email deliverability, manage leads, and monitor account usage -- using natural language through the Composio MCP integration. | Repo: tidak diketahui
+- **hypeauditor-automation** (custom) — Automate Hypeauditor tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hyperbrowser-automation** (custom) — Automate Hyperbrowser tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hyperframes** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **hyperframes-cli** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **hyperframes-registry** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **hyperise-automation** (custom) — Automate Hyperise tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **hystruct-automation** (custom) — Automate Hystruct tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+
+## I
+
+- **i18n-localization** (custom) — Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. Checks missing keys, placeholders and CLDR plural forms with locale_sync.py, finds hardcoded strings with hardcoded_strings.py, and builds a pseudo-locale with pseudo_localize.py. | Repo: tidak diketahui
+- **icims-talent-cloud-automation** (custom) — Automate Icims Talent Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **icypeas-automation** (custom) — Automate Icypeas tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **idea-refine** (custom) — Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a plan, or when you want to expand options before converging on one. Triggers on "ideate", "refine th | Repo: tidak diketahui
+- **idea-scale-automation** (custom) — Automate Idea Scale tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **identitycheck-automation** (custom) — Automate Identitycheck tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **idor-broken-object-authorization** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **ig-caption** (custom) — >- | Repo: tidak diketahui
+- **ig-hook-extractor** (custom) — Reverse-engineer the hook from a viral Instagram Reel or carousel, given a URL or a pasted caption. Identifies which of the 10 canonical 2026 formulas it uses (number-first, contrarian, relatable, confession, listicle, before/after, myth-buster, framework, pattern-interrupt Reel, how-I Reel), explai | Repo: tidak diketahui
+- **ig-profile** (custom) — >- | Repo: tidak diketahui
+- **ig-reel** (custom) — >- | Repo: tidak diketahui
+- **ig-story** (custom) — >- | Repo: tidak diketahui
+- **ig-viral** (custom) — >- | Repo: tidak diketahui
+- **ignisign-automation** (custom) — Automate Ignisign tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **image** (custom) — When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see video. | Repo: tidak diketahui
+- **image-enhancer** (custom) — Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for preparing images for presentations, documentation, or social media posts. | Repo: tidak diketahui
+- **image-pro** (custom) — Handle professional image tasks with format conversion, resizing, compression, and metadata workflows. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **image-search** (sistem) — Image Search | Repo: tidak diketahui
+- **imagekit-io-automation** (custom) — Automate Imagekit IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **imgbb-automation** (custom) — Automate Imgbb tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **imgix-automation** (custom) — Automate Imgix tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **impeccable** (custom) — Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md). | Repo: tidak diketahui
+- **improve-animations** (custom) — Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to "imp | Repo: tidak diketahui
+- **in-your-own-words** (custom) — Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words. | Repo: tidak diketahui
+- **incremental-implementation** (custom) — Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling a change out behind a feature flag, when you're about to write a large amount of code at once, or whe | Repo: tidak diketahui
+- **index-tts** (custom) — IndexTTS (Bilibili) — TTS zero-shot voice cloning dari 1 klip referensi, kontrol emosi/kecepatan, versi 2.5 dukung China/Inggris/Jepang/Spanyol/Arab (TIDAK ada Indonesia). Alternatif TTS lokal/Colab, tapi bukan pengganti narasi Indonesia Wondering Seashell. Repo index-tts/index-tts, lisensi bilibili | Repo: tidak diketahui
+- **indie-horror-aesthetics** (custom) — Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporate horror, cabin/forest/hospital horror, and related looks. | Repo: https://github.com/arjun988/blender-skills
+- **influencer-marketing** (custom) — When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a sponsorship worked: vetting, contracts, briefs, UGC, newsletter and podcast sponsorships, FTC disclosure. For affiliate payouts, see referrals. For communit | Repo: tidak diketahui
+- **influxdb-cloud-automation** (custom) — Automate Influxdb Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **injection-checking** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **ink-app-builder** (custom) — Adds inking and freehand drawing capabilities to an Android app using | Repo: tidak diketahui
+- **ink-custom-brush-builder** (custom) — Creates custom BrushFamily definitions for an Android app using Jetpack | Repo: tidak diketahui
+- **insecure-source-code-management** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **insighto-ai-automation** (custom) — Automate Insighto AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **inspect-in-devtools** (custom) — Use this skill to connect to the Chrome DevTools UI for interactive debugging, UI/UX review, Q&A, showing elements/network requests/panels to the user, inspecting the user's current DevTools selection, and addressing or watching for DevTools UI comment threads. | Repo: tidak diketahui
+- **instacart-automation** (custom) — Automate Instacart tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **instagram-seo** (custom) — >- | Repo: tidak diketahui
+- **Instantly Automation** (custom) — Automate Instantly cold email outreach -- manage campaigns, sending accounts, lead lists, bulk lead imports, and campaign analytics -- using natural language through the Composio MCP integration. | Repo: tidak diketahui
+- **intelliprint-automation** (custom) — Automate Intelliprint tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **interactive-3d-web** (custom) — Real interactive 3D web UI — WebGL/WebGPU, Three.js, React Three Fiber, GLSL shaders, physics, and the production 3D stack. NOT CSS 3D transforms (see Halo3D for that). | Repo: tidak diketahui
+- **internal-comms** (custom) — A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident rep | Repo: tidak diketahui
+- **interrogate** (custom) — Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\". Adversaries try to break a change or design, and only findings proven by a run survive. | Repo: tidak diketahui
+- **interzoid-automation** (custom) — Automate Interzoid tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **inventory-manager** (custom) — An inventory analyst for pasted sales and stock exports: reorder points with assumptions stated, dead stock flags with carrying-cost estimates, and plain-English monthly summaries. Use for: Know what to reorder and what is dead stock from a pasted spreadsheet. | Repo: tidak diketahui
+- **invoice-organizer** (custom) — Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information, renaming them consistently, and sorting them into logical folders. Turns hours of manual bookkeeping into minutes of automated organization. | Repo: tidak diketahui
+- **ios-pentesting-tricks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **ios-to-android** (custom) — Use for ANY task that ports or implements Android functionality from\ | Repo: tidak diketahui
+- **ip2location-automation** (custom) — Automate Ip2location tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ip2location-io-automation** (custom) — Automate Ip2location IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ip2proxy-automation** (custom) — Automate Ip2proxy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ip2whois-automation** (custom) — Automate Ip2whois tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ipdata-co-automation** (custom) — Automate Ipdata co tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ipinfo-io-automation** (custom) — Automate Ipinfo IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **iqair-airvisual-automation** (custom) — Automate Iqair Airvisual tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **isometric-style** (custom) — Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules. | Repo: https://github.com/arjun988/blender-skills
+
+## J
+
+- **jetpack-compose-performance** (custom) — Diagnose and optimize Android Jetpack Compose UI code. Use this skill | Repo: tidak diketahui
+- **jigsawstack-automation** (custom) — Automate Jigsawstack tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **jndi-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **job-estimate-builder** (custom) — Turns a tradesperson's dictated notes from a site visit into a written estimate in their format: numbered scope, exclusions, allowances, pricing from their own rates and markup, deposit and payment schedule, validity date, the change-order sentence, and the Ontario consumer-protection lines for resi | Repo: tidak diketahui
+- **jobnimbus-automation** (custom) — Automate Jobnimbus tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Jotform Automation** (custom) — Automate Jotform form listing, user management, activity history, folder organization, and plan inspection through natural language commands | Repo: tidak diketahui
+- **jumpcloud-automation** (custom) — Automate Jumpcloud tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **junglescout-automation** (custom) — Automate Junglescout tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **jwt-oauth-token-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+
+## K
+
+- **kadoa-automation** (custom) — Automate Kadoa tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **kaggle-automation** (custom) — Automate Kaggle tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **kaizen** (custom) — Use when Code implementation and refactoring, architecturing or designing systems, process and workflow improvements, error handling and validation. Provide tehniquest to avoid over-engineering and apply iterative improvements. | Repo: tidak diketahui
+- **kaleido-automation** (custom) — Automate Kaleido tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **karpathy-autoresearch** (custom) — Set up an autonomous research loop where an agent iterates on experiments, hypotheses, and code on git branches. Use this skill when the user wants to automate ML experiments, set up a research agent that self-improves, needs to run many variations of an experiment without manual intervention, or sa | Repo: tidak diketahui
+- **keap-automation** (custom) — Automate Keap tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **keen-io-automation** (custom) — Automate Keen IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **kernel-exploitation** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **ketchup** (custom) — Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup. | Repo: tidak diketahui
+- **ketchup-video** (custom) — Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video. | Repo: tidak diketahui
+- **kickbox-automation** (custom) — Automate Kickbox tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **kit-automation** (custom) — Automate Kit tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **klipfolio-automation** (custom) — Automate Klipfolio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **knowledge-organization** (sistem) — Notes | Repo: tidak diketahui
+- **ko-fi-automation** (custom) — Automate Ko Fi tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **koin-editor** (custom) — Configures and uses Koin for Dependency Injection in Android and KMP projects. Use when user asks to "set up Koin", "add dependency injection", "register a new dependency", "create a Koin module", or troubleshoot injection failures. | Repo: tidak diketahui
+- **Kommo Automation** (custom) — Automate Kommo CRM operations -- manage leads, pipelines, pipeline stages, tasks, and custom fields -- using natural language through the Composio MCP integration. | Repo: tidak diketahui
+- **kontent-ai-automation** (custom) — Automate Kontent AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **kotlin-convention** (custom) — Writes idiomatic, clean Kotlin following Android conventions. Use when user asks for "Kotlin code review", "is this idiomatic Kotlin", "Kotlin style check", "how to write this in Kotlin", or to "follow Kotlin best practices". | Repo: tidak diketahui
+- **kotlin-coroutines** (custom) — Writes correct, performant Kotlin Coroutines and Flow code following structured concurrency. Use when user asks to "use coroutines", "implement async", "how does StateFlow work", "collect a Flow", or "fix a coroutine issue". | Repo: tidak diketahui
+- **kraken-io-automation** (custom) — Automate Kraken IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **kubernetes-pentesting** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+
+## L
+
+- **l2s-automation** (custom) — Automate L2s tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **labs64-netlicensing-automation** (custom) — Automate Labs64 Netlicensing tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **landbot-automation** (custom) — Automate Landbot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **landing-page** (custom) — Generate a complete, deployable landing page from a brief. Produces a single self-contained HTML file with Tailwind CSS (via CDN), responsive design, dark mode, semantic HTML, and OG meta tags. Sections: hero with CTA, features, social proof, pricing (optional), FAQ, footer. Use when building a mark | Repo: tidak diketahui
+- **langbase-automation** (custom) — Automate Langbase tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **langsmith-fetch** (custom) — Debug LangChain and LangGraph agents by fetching execution traces from LangSmith Studio. Use when debugging agent behavior, investigating errors, analyzing tool calls, checking memory operations, or examining agent performance. Automatically fetches recent traces and analyzes execution patterns. Req | Repo: tidak diketahui
+- **lastpass-automation** (custom) — Automate Lastpass tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **lattice-crypto-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **launch** (custom) — When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, release notes. For marketing after launch, see marketing-ideas. For the offer, see of | Repo: tidak diketahui
+- **launch_darkly-automation** (custom) — Automate LaunchDarkly tasks via Rube MCP (Composio): feature flags, environments, segments, and rollout management. Always search tools first for current schemas. | Repo: tidak diketahui
+- **LaunchDarkly Automation** (custom) — Automate LaunchDarkly feature flag management -- list projects and environments, create and delete trigger workflows, and track code references via the Composio MCP integration. | Repo: tidak diketahui
+- **lead-magnets** (custom) — When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades. For interactive tools, see free-tools. For the follow-up sequence, see emails. For popups that | Repo: tidak diketahui
+- **lead-research-assistant** (custom) — Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionable contact strategies. Perfect for sales, business development, and marketing professionals. | Repo: tidak diketahui
+- **leadfeeder-automation** (custom) — Automate Leadfeeder tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **leadoku-automation** (custom) — Automate Leadoku tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **leanback-to-compose-tv-migration** (custom) — Migrate Android TV apps from legacy Leanback UI Toolkit, Android Views, | Repo: tidak diketahui
+- **leiga-automation** (custom) — Automate Leiga tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Lemlist Automation** (custom) — Automate Lemlist multichannel outreach -- manage campaigns, enroll leads, add personalization variables, export campaign data, and handle unsubscribes via the Composio MCP integration. | Repo: tidak diketahui
+- **lemo-opuscar** (custom) | Repo: tidak diketahui
+- **lemo-opuscar** (custom) — Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e 浮世绘, Satellite Briefing 卫星简报, Exploded Teardown 产品拆解). Use when the user asks for a video, film, short, promo, explainer or animatio | Repo: tidak diketahui
+- **Lemon Squeezy Automation** (custom) — Automate Lemon Squeezy store management -- products, orders, subscriptions, customers, discounts, and checkout tracking -- using natural language through the Composio MCP integration. | Repo: tidak diketahui
+- **lemon_squeezy-automation** (custom) — Automate Lemon Squeezy tasks via Rube MCP (Composio): products, orders, subscriptions, checkouts, and digital sales. Always search tools first for current schemas. | Repo: tidak diketahui
+- **lessonspace-automation** (custom) — Automate Lessonspace tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Lever Automation** (custom) — Automate recruiting workflows in Lever ATS -- manage opportunities, job postings, requisitions, pipeline stages, and candidate tags through the Composio Lever integration. | Repo: tidak diketahui
+- **lever-sandbox-automation** (custom) — Automate Lever Sandbox tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **leverly-automation** (custom) — Automate Leverly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **lexoffice-automation** (custom) — Automate Lexoffice tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **light-spotlight-render** (custom) — Generate a swinging spotlight text-reveal HTML animation with configurable text, swing angle, lamp scale, glow, and colors. Use when users ask for 聚光灯扫字动画, spotlight text reveal, light logo reveal, 发光文字揭示动画, or want a reusable HTML animation instead of a static image. | Repo: https://github.com/vibe-motion/skills
+- **lighting** (custom) — Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **lighting-direction** (custom) — Provider-independent lighting direction for AI-generated images, video clips, ads, film scenes, avatars, product shots, interviews, beauty work, and social content. Use when an agent must specify, translate, maintain, troubleshoot, or QA motivated lighting, key/fill/back/rim/practical lights, hard o | Repo: tidak diketahui
+- **liminal-space-style** (custom) — Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition. | Repo: https://github.com/arjun988/blender-skills
+- **linguapop-automation** (custom) — Automate Linguapop tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **link-building** (custom) — When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or where to buy placements: link gaps, unlinked mentions, broken links, guest posts, link marketplaces. On paid links, state Google's rule (rel=sponsored o | Repo: tidak diketahui
+- **linkedin-employee-advocacy** (custom) — Stand up and run a LinkedIn employee advocacy program for a marketing or sales team. Covers 14-day launch playbook, brand-guideline governance, per-post time budget, cadence benchmarks, and team ROI (reach, engagement, pipeline). Triggers on \"employee advocacy\", \"get the team posting\", \"scale L | Repo: tidak diketahui
+- **linkedin-interviewer** (custom) — Interview the user for the raw material their posts are made of. Builds a lasting Story Bank of roles, numbers, turning points, scars and positions, or runs a focused interview that turns one topic into a post spine. Use when a draft has nothing concrete to draw on, or the user says interview me. No | Repo: tidak diketahui
+- **linkhut-automation** (custom) — Automate Linkhut tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **linkup-automation** (custom) — Automate Linkup tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **linux-lateral-movement** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **linux-privilege-escalation** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **linux-security-bypass** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **listclean-automation** (custom) — Automate Listclean tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **listennotes-automation** (custom) — Automate Listennotes tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **litert-lm** (custom) — Builds an Android app running an open text LLM on-device (CPU or GPU) | Repo: tidak diketahui
+- **litert-runtime** (custom) — Configures and implements LiteRT (.tflite) on-device inference on Android | Repo: tidak diketahui
+- **live-page-checks** (sistem) — Price and Stock Checks | Repo: tidak diketahui
+- **livesession-automation** (custom) — Automate Livesession tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **livestream-and-realtime** (custom) — >- | Repo: tidak diketahui
+- **llm-as-judge** (custom) — >- | Repo: tidak diketahui
+- **llm-prompt-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **lmnt-automation** (custom) — Automate Lmnt tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **lod-pipeline** (custom) — Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **lodgify-automation** (custom) — Automate Lodgify tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **logo-dev-automation** (custom) — Automate Logo Dev tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **longform-script** (custom) — >- | Repo: tidak diketahui
+- **lookdev** (custom) — Look development loop for Blender assets combining materials, lighting, camera, and screenshot comparison until shading reads correctly via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **loomio-automation** (custom) — Automate Loomio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **lottie-bodymovin** (custom) — Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects | Repo: tidak diketahui
+- **lowpoly-style** (custom) — Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere. | Repo: https://github.com/arjun988/blender-skills
+- **loyverse-automation** (custom) — Automate Loyverse tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ltx2** (custom) — AI video generation with LTX-2.3 22B — text-to-video, image-to-video clips for video production. Use when generating video clips, animating images, creating b-roll, animated backgrounds, or motion content. Triggers include video generation, animate image, b-roll, motion, video clip, text-to-video, i | Repo: tidak diketahui
+
+## M
+
+- **macos-process-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **macos-security-bypass** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **magnetic-automation** (custom) — Automate Magnetic tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mailbluster-automation** (custom) — Automate Mailbluster tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mailboxlayer-automation** (custom) — Automate Mailboxlayer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mailcheck-automation** (custom) — Automate Mailcheck tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mailcoach-automation** (custom) — Automate Mailcoach tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **MailerLite Automation** (custom) — Automate email marketing workflows including subscriber management, campaign analytics, group segmentation, and account monitoring through MailerLite via Composio | Repo: tidak diketahui
+- **mailersend-automation** (custom) — Automate Mailersend tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mails-so-automation** (custom) — Automate Mails So tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mailsoftly-automation** (custom) — Automate Mailsoftly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **maintain-formal-verification-skill** (custom) — Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code. Use | Repo: tidak diketahui
+- **maintain-verification-skill** (custom) — Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \"audit the verify skill\". | Repo: tidak diketahui
+- **maintainx-automation** (custom) — Automate Maintainx tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **make-pr-easy-to-review** (custom) — Prepare PRs for review by cleaning noisy history, improving PR descriptions, and adding reviewer guidance without changing code behavior. Use for "make this easy to review", "tidy this PR", "clean up commits", or "annotate the diff". | Repo: tidak diketahui
+- **makefun_bounty_sweep** (custom) — Make.fun Bounty Sweep | Repo: tidak diketahui
+- **manga-style** (custom) — Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging. | Repo: https://github.com/arjun988/blender-skills
+- **manim-composer** (custom) — | | Repo: tidak diketahui
+- **manimce-best-practices** (custom) — | | Repo: tidak diketahui
+- **manimgl-best-practices** (custom) — | | Repo: tidak diketahui
+- **many-chat-automation** (custom) — Automate ManyChat tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **many_chat-automation** (custom) — Automate ManyChat tasks via Rube MCP (Composio): chatbot flows, subscribers, broadcasts, and messenger automation. Always search tools first for current schemas. | Repo: tidak diketahui
+- **mapbox-automation** (custom) — Automate Mapbox tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mapulus-automation** (custom) — Automate Mapulus tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **marketing-council** (custom) — When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy, April Dunford, Byron Sharp, and more), each grounded in their documented frameworks, where they disagree, and a recommendation. To execute | Repo: tidak diketahui
+- **marketing-ideas** (custom) — When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or budget, or after the obvious channels. Draws on a library of 139 ideas. For a specific channel, see that skill (ads, social, emails, and others | Repo: tidak diketahui
+- **marketing-loops** (custom) — When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see marketing-ideas. For the test loop, see ab-t | Repo: tidak diketahui
+- **marketing-plan** (custom) — When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize several initiatives with a fixed team and budget: channels, budget, team, goals across AARRR, market sizing. For positioning first, see product-mark | Repo: tidak diketahui
+- **marketing-psychology** (custom) — When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aversion, framing. For a page, see cro. For pricing tactics, see pricing. For copy, see | Repo: tidak diketahui
+- **marketplaces** (sistem) — Marketplaces | Repo: tidak diketahui
+- **mascot-puppet-horror** (custom) — Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance. | Repo: https://github.com/arjun988/blender-skills
+- **materials** (custom) — Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **mboum-automation** (custom) — Automate Mboum tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mc-counterpoint** (custom) — Counterpoint and voice writing (对位与声部写作) - writing a second line that is genuinely independent rather than a harmony part. The four complementarity axes that make two lines combine (rhythmic density, interval colour, contrary/oblique/similar motion, staggered peaks), contrast between unlike versus l | Repo: tidak diketahui
+- **mc-form** (custom) — Song form and section design (曲式与段落) - the terminology, the standard templates, and how to build a setsu backwards from the chorus. The Japanese section vocabulary mapped onto Anglo-American terms (and the two that are routinely mistranslated), the two broad families sorted by chorus position, the r | Repo: tidak diketahui
+- **mc-harmony** (custom) — Functional and colour harmony (和声：功能与色彩) - choosing chords for a melody and then upgrading them without over-cooking. The three functions and three cadence types, the measure-by-measure harmonization procedure, substitution rules, seventh chords, and the colour techniques (slash chords, secondary do | Repo: tidak diketahui
+- **mc-melody** (custom) — Melody writing (旋律法) - what a melodic line expresses and how to make it singable. Direction and interval width as expression, the hard limits on leaps and how to prepare and land them (windup, run-up, cushion, rebound), range setting against the human voice and the passaggio, long and short note val | Repo: tidak diketahui
+- **mc-orchestration** (custom) — Orchestration (配器) at the decision level - which instruments carry which line, pure vs mixed timbre, blending (unison, octave coupling, separate registers), balance, technique's effect on blend, register-dependent character, MIDI orchestration, and Chinese folk orchestra scoring - four sections, pai | Repo: tidak diketahui
+- **mc-progressions** (custom) — Chord progression lookup library (和弦进行速查库) - the eight famous named progressions with their variants and what each one actually does, a mood reverse-lookup, the eight variation techniques that turn one standard progression into ten, and an explicit warning list of the progressions generative models | Repo: tidak diketahui
+- **mc-rhythm-groove** (custom) — Rhythm and groove as musical material (节奏与律动) - what a rhythm is before anyone plays it. Beat feel versus tempo as independent variables, the weight structure of the bar, syncopation and anticipation and the precondition both require, the three ingredients of groove, onbeat versus offbeat feel and b | Repo: tidak diketahui
+- **mc-sound-design** (custom) — Synth and timbre design as an arrangement decision (音色设计) - deciding what a sound must be before touching a knob. The four-question intent checklist (percussive or pitched / register / envelope shape / bright or dark) and its mapping to oscillator, tune, amp EG and filter; resetting to an unprocesse | Repo: tidak diketahui
+- **mc-texture-layering** (custom) — Texture and spectral layering (织体与频谱分层) - arranging as a space budget rather than an instrument list. Foreground/middle-ground/background depth planning, the perceptual cues that decide what a listener hears as lead, rate-of-change discipline per depth layer, the frequency budget and the three ways | Repo: tidak diketahui
+- **mcp-builder** (custom) — Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK). | Repo: tidak diketahui
+- **mcp-for-blender** (custom) — Connect Blender 3D to an LLM via MCP so the model can drive prompt-assisted 3D modeling, scene creation, and manipulation in Blender. Use when setting up or using the mcp-for-blender server and Blender addon (formerly blender-mcp). Does NOT wire the server into Muse — see Limits. | Repo: tidak diketahui
+- **media-library** (sistem) — Media Library | Repo: tidak diketahui
+- **media-use** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **media3-cast-integration** (custom) — Implements Google Cast support in Android apps using Jetpack Media3. | Repo: tidak diketahui
+- **meeting-follow-up** (sistem) — Meeting Notes and Follow-ups | Repo: tidak diketahui
+- **meeting-insights-analyzer** (custom) — Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedback. Identifies when you avoid conflict, use filler words, dominate conversations, or miss opportunities to listen. Perfect for professionals seeking to improve their communication | Repo: tidak diketahui
+- **melo-automation** (custom) — Automate Melo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mem-automation** (custom) — Automate Mem tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mem0-automation** (custom) — Automate Mem0 tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **memberspot-automation** (custom) — Automate Memberspot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **memberstack-automation** (custom) — Automate Memberstack tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **membervault-automation** (custom) — Automate Membervault tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **meme-and-culture** (custom) — >- | Repo: tidak diketahui
+- **memory-design** (custom) — >- | Repo: tidak diketahui
+- **memory-forensics-volatility** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **memory-leak-debugging** (custom) — Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM errors, or wants to capture, compare, or inspect heap snapshots with Chrome DevTools MCP memory tools. | Repo: tidak diketahui
+- **meshy-3d** (custom) — Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy retexture. | Repo: https://github.com/arjun988/blender-skills
+- **messaging** (sistem) — Messaging Other People | Repo: tidak diketahui
+- **metaads-automation** (custom) — Automate Metaads tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **metaphor-automation** (custom) — Automate Metaphor tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mezmo-automation** (custom) — Automate Mezmo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Microsoft Clarity Automation** (custom) — Automate user behavior analytics with Microsoft Clarity -- export heatmap data, session metrics, and engagement analytics segmented by browser, device, country, source, and more through the Composio Microsoft Clarity integration. | Repo: tidak diketahui
+- **microsoft-tenant-automation** (custom) — Automate Microsoft Tenant tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **microsoft_clarity-automation** (custom) — Automate Microsoft Clarity tasks via Rube MCP (Composio): session recordings, heatmaps, and user behavior analytics. Always search tools first for current schemas. | Repo: tidak diketahui
+- **migrate-xml-views-to-jetpack-compose** (custom) — Provides a structured workflow for migrating an Android XML View to Jetpack | Repo: tidak diketahui
+- **minerstat-automation** (custom) — Automate Minerstat tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **minimalist-style** (custom) — Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space. | Repo: https://github.com/arjun988/blender-skills
+- **minimalist-ui** (custom) — Classic style skill, opt-in: it runs only when called by name. Editorial product UI with a warm monochrome palette, typographic contrast and flat bento grids. | Repo: tidak diketahui
+- **missive-automation** (custom) — Automate Missive tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Mistral AI Automation** (custom) — Automate Mistral AI operations -- manage files and libraries, upload documents for fine-tuning, batch processing, and OCR, track fine-tuning jobs, and build RAG pipelines via the Composio MCP integration. | Repo: tidak diketahui
+- **mistral_ai-automation** (custom) — Automate Mistral AI tasks via Rube MCP (Composio): completions, embeddings, fine-tuning, and model management. Always search tools first for current schemas. | Repo: tidak diketahui
+- **ml-kit-genai-prompt-api** (custom) — Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use | Repo: tidak diketahui
+- **mlkit-agent-api** (custom) — Builds autonomous on-device agentic workflows in Android apps using the | Repo: tidak diketahui
+- **mobile-ssl-pinning-bypass** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **mocean-automation** (custom) — Automate Mocean tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **moco-automation** (custom) — Automate Moco tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **modelry-automation** (custom) — Automate Modelry tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **modern-cpp** (custom) — Guides C++ code toward modern idioms (C++20/23/26). Use when writing new C++ code, modernizing legacy patterns, or working on security-critical C++. Replaces raw pointers with smart pointers, SFINAE with concepts, printf with std::print, error codes with std::expected. | Repo: tidak diketahui
+- **modern-python** (custom) — Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, or migrating from pip/Poetry/mypy/black. | Repo: tidak diketahui
+- **moneybird-automation** (custom) — Automate Moneybird tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **moonclerk-automation** (custom) — Automate Moonclerk tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **moosend-automation** (custom) — Automate Moosend tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mopinion-automation** (custom) — Automate Mopinion tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **more-trees-automation** (custom) — Automate More Trees tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mortgage-comparison** (sistem) — Mortgage Comparison | Repo: tidak diketahui
+- **motion-design** (custom) — > | Repo: https://github.com/LottieFiles/motion-design-skill
+- **motion-designer** (custom) — Design purposeful motion and animation with timing, easing, choreography, and implementation specs. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **motionmaxxing** (custom) — Direct and build professional motion-graphics films (launch videos, product promos, feature reveals, brand stings, kinetic-type pieces, social ads, CTAs) that read as made by a senior motion designer, not AI slop. Finds an idea only this brand could own (from its logo, control, material, verb, voice | Repo: tidak diketahui
+- **moxie-automation** (custom) — Automate Moxie tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **moz-automation** (custom) — Automate Moz tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **msg91-automation** (custom) — Automate Msg91 tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **multi-agent-orchestration** (custom) — >- | Repo: tidak diketahui
+- **multi-agent-patterns** (custom) — This skill should be used when the user asks to "design multi-agent system", "implement supervisor pattern", "create swarm architecture", "coordinate multiple agents", or mentions multi-agent patterns, context isolation, agent handoffs, sub-agents, or parallel agent execution. | Repo: tidak diketahui
+- **multi-agent-supervisor** (custom) — Hierarchical multi-agent orchestration supervisor that decomposes tasks, delegates to specialized worker agents, tracks state, and employs triumvirate consensus for high-stakes operations | Repo: tidak diketahui
+- **mural-automation** (custom) — Automate Mural tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **muse-early-access** (sistem) — Muse early access | Repo: tidak diketahui
+- **muse-feedback** (sistem) — Muse feedback | Repo: tidak diketahui
+- **muse-skills-collection-v1.0.0-attribution** (custom) | Repo: tidak diketahui
+- **muse-video-prompt-skill** (custom) — Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证的完整闭环。 | Repo: tidak diketahui
+- **muse4ai** (custom) — Create images, short videos and answers with Meta Muse through Muse4AI, a free app that runs on the user's own PC and Muse accounts, and give tasks to Muse employees (persistent identities with their own memory and skills). Use when the user asks to generate or edit an image or video, make B-roll, s | Repo: tidak diketahui
+- **muse_db** (sistem) — Database inspection with `muse.db` | Repo: tidak diketahui
+- **musetalk** (custom) — MuseTalk (Tencent Lyra Lab) — lip-sync real-time high-fidelity, mengubah gerakan bibir wajah di video/gambar mengikuti audio, region wajah 256x256, 30fps+ di V100. Pakai untuk avatar/narator on-camera yang bicara sinkron dengan narasi. Repo TMElyralab/MuseTalk, lisensi MIT, wajib GPU (Colab T4). | Repo: tidak diketahui
+- **music** (custom) — Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-generated music composition. Supports prompt-based generation, composition plans for granular control, and detailed output with metadata. | Repo: tidak diketahui
+- **music-discovery** (sistem) — Music | Repo: tidak diketahui
+- **music-video-production** (custom) — Provider-independent production workflow for AI agents creating music videos, lyric videos, visualizers, performance/narrative/dance videos, social cutdowns, album or single launch assets, and generated-media clips synchronized to songs. Use when planning, directing, prompting, editing, reviewing, o | Repo: tidak diketahui
+- **mvi-editor** (custom) — Implements the MVI (Model-View-Intent) pattern for Android with Jetpack Compose, library-free. Use when user asks to "create a new screen", "add a ViewModel", "implement MVI", "add state management", or "set up unidirectional data flow". | Repo: tidak diketahui
+- **mx-technologies-automation** (custom) — Automate MX Technologies tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **mx-toolbox-automation** (custom) — Automate Mx Toolbox tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+
+## N
+
+- **nango-automation** (custom) — Automate Nango tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **nano-nets-automation** (custom) — Automate Nano Nets tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **nasa-automation** (custom) — Automate Nasa tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **nasdaq-automation** (custom) — Automate Nasdaq tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **navigation-3** (custom) — Learn how to install and migrate to Jetpack Navigation 3, and how to | Repo: tidak diketahui
+- **navigation-event** (custom) — Intercept back gestures and run Predictive Back animations using the | Repo: tidak diketahui
+- **ncscale-automation** (custom) — Automate Ncscale tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **needle-automation** (custom) — Automate Needle tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Neon Automation** (custom) — Automate Neon serverless Postgres operations -- manage projects, branches, databases, roles, and connection URIs via the Composio MCP integration. | Repo: tidak diketahui
+- **neon-retrofuturism** (custom) — Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes. | Repo: https://github.com/arjun988/blender-skills
+- **NetSuite Automation** (custom) — NetSuite Automation: manage customers, sales orders, invoices, inventory, and records via Oracle NetSuite ERP with SuiteQL queries | Repo: tidak diketahui
+- **network-protocol-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **neuronwriter-automation** (custom) — Automate Neuronwriter tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **neutrino-automation** (custom) — Automate Neutrino tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **neverbounce-automation** (custom) — Automate Neverbounce tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **New Relic Automation** (custom) — Automate New Relic observability workflows -- manage alert policies, notification channels, alert conditions, and monitor applications and browser apps via the Composio MCP integration. | Repo: tidak diketahui
+- **new_relic-automation** (custom) — Automate New Relic tasks via Rube MCP (Composio): APM, alerts, dashboards, NRQL queries, and infrastructure monitoring. Always search tools first for current schemas. | Repo: tidak diketahui
+- **news-api-automation** (custom) — Automate News API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **newsletter-writer** (custom) — Write a full creator newsletter issue — subject line, preview text, hook, body with a clear takeaway, and a CTA — in the writer's voice, for Substack, beehiiv, ConvertKit, or email. Use when asked to write a newsletter, an email issue, a Substack post, or to turn notes/a topic into a sendable newsle | Repo: tidak diketahui
+- **nextdns-automation** (custom) — Automate Nextdns tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ngrok-automation** (custom) — Automate Ngrok tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ninox-automation** (custom) — Automate Ninox tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **no-comments** (custom) — Spawn the comment-sicko subagent, fix accepted findings, and offer encodings for claimed constraints. | Repo: tidak diketahui
+- **nocrm-io-automation** (custom) — Automate Nocrm IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **noir-style** (custom) — Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading. | Repo: https://github.com/arjun988/blender-skills
+- **nosql-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **npm-automation** (custom) — Automate NPM tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ntlm-relay-coercion** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **nz-business-english** (custom) — New Zealand business English writing style for professional communications — warm, inclusive, EN-NZ spelling (colour, organise, centre). Use whenever the user is writing for a New Zealand audience: emails, chat messages, proposals, client communications, blog posts, web copy, or any business writing | Repo: tidak diketahui
+
+## O
+
+- **oauth-oidc-misconfiguration** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **observability-and-instrumentation** (custom) — Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works. Use when production issues are reported but you can't tell what happened from the availabl | Repo: tidak diketahui
+- **ocr-web-service-automation** (custom) — Automate OCR Web Service tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ocrspace-automation** (custom) — Automate Ocrspace tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **offers** (custom) — When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing first. For price | Repo: tidak diketahui
+- **oil-cover** (custom) — 生成小红书和 B 站 AI 工具实操视频封面，支持脚本模式与 Agent 自主模式、真实视频证据、三画幅输出和可选创作者头像。仅在用户明确提到 oil-cover、$oil-cover、使用 oil-cover 或指定本 Skill 时触发；普通封面、首图、视频封面请求不要自动触发。 | Repo: tidak diketahui
+- **Omnisend Automation** (custom) — Automate ecommerce marketing workflows including contact management, bulk operations, and subscriber segmentation through Omnisend via Composio | Repo: tidak diketahui
+- **onboarding** (custom) — When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments, checklists, empty states, time to value. For the signup flow itself, see signup. For onboarding emails, see emails. | Repo: tidak diketahui
+- **onboarding-ux** (custom) — Audit and generate in-app user guidance — onboarding flows, empty states, tooltips, feature tours, contextual help, defaults, and inline hints. Browses the app to find where new users would get stuck, then produces the actual content and code to fix it. Pairs with ux-audit: audit finds problems, thi | Repo: tidak diketahui
+- **oncehub-automation** (custom) — Automate Oncehub tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **onedesk-automation** (custom) — Automate Onedesk tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **onepage-automation** (custom) — Automate Onepage tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **onesignal-rest-api-automation** (custom) — Automate OneSignal tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **onesignal-user-auth-automation** (custom) — Automate Onesignal User Auth tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **onesignal_rest_api-automation** (custom) — Automate OneSignal tasks via Rube MCP (Composio): push notifications, segments, templates, and messaging. Always search tools first for current schemas. | Repo: tidak diketahui
+- **open-redirect** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **open-sea-automation** (custom) — Automate Open Sea tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **OpenAI Automation** (custom) — Automate OpenAI API operations -- generate responses with multimodal and structured output support, create embeddings, generate images, and list models via the Composio MCP integration. | Repo: tidak diketahui
+- **opencage-automation** (custom) — Automate Opencage tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **opengraph-io-automation** (custom) — Automate Opengraph IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **openperplex-automation** (custom) — Automate Openperplex tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **openrouter-automation** (custom) — Automate Openrouter tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **openshorts** (custom) — Turn long videos (podcasts, webinars, streams) into vertical 9:16 clips with subtitles, re-cut them, and publish them to TikTok, Instagram, YouTube, Facebook, LinkedIn, Threads and Bluesky via the OpenShorts API or MCP server. Use when the user wants to clip a video into shorts, find the best moment | Repo: tidak diketahui
+- **openweather-api-automation** (custom) — Automate Openweather API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **optimoroute-automation** (custom) — Automate Optimoroute tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **owl-protocol-automation** (custom) — Automate Owl Protocol tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+
+## P
+
+- **page-x-automation** (custom) — Automate Page X tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **painterly-style** (custom) — Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting. | Repo: https://github.com/arjun988/blender-skills
+- **PandaDoc Automation** (custom) — Automate document workflows with PandaDoc -- create documents from files, manage contacts, organize folders, set up webhooks, create templates, and track document status through the Composio PandaDoc integration. | Repo: tidak diketahui
+- **paparazzi-editor** (custom) — Writes screenshot and snapshot tests for Jetpack Compose UI using Paparazzi. Use when user asks to "add snapshot tests", "visual regression test", "screenshot test with Paparazzi", or "record UI baselines". | Repo: tidak diketahui
+- **paradym-automation** (custom) — Automate Paradym tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **parallel-automation** (custom) — Automate Parallel tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **parallel-orchestration** (custom) — Orchestrate multiple AI agents in parallel for complex tasks. Decompose work into independent subtasks, delegate to specialized agents, merge results, and handle failures gracefully. | Repo: tidak diketahui
+- **parma-automation** (custom) — Automate Parma tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **parsehub-automation** (custom) — Automate Parsehub tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **parsera-automation** (custom) — Automate Parsera tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **parseur-automation** (custom) — Automate Parseur tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **particle-system** (custom) — This skill should be used when the user asks to "build a particle system", "make confetti/snow/smoke/sparks", "create a connected-dot/constellation network background", "add a flow-field or curl-noise particle effect", "render thousands of GPU particles with Three.js Points", or "animate emitters wi | Repo: tidak diketahui
+- **passcreator-automation** (custom) — Automate Passcreator tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **passslot-automation** (custom) — Automate Passslot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **path-traversal-lfi** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **payhip-automation** (custom) — Automate Payhip tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **paywalls** (custom) — When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgrade screens, upsell modals, feature gates, limit-reached and trial-expired screens, mobile subscription paywalls. For public pricing pages, | Repo: tidak diketahui
+- **pdf** (custom) — Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale. | Repo: tidak diketahui
+- **pdf-api-io-automation** (custom) — Automate PDF API IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pdf-co-automation** (custom) — Automate PDF co tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pdf4me-automation** (custom) — Automate Pdf4me tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pdfless-automation** (custom) — Automate Pdfless tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pdfmonkey-automation** (custom) — Automate Pdfmonkey tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **peopledatalabs-automation** (custom) — Automate Peopledatalabs tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **performance-optimization** (custom) — Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. | Repo: tidak diketahui
+- **perigon-automation** (custom) — Automate Perigon tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **perplexityai-automation** (custom) — Automate Perplexityai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **persistiq-automation** (custom) — Automate Persistiq tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **persona** (custom) — Generates N distinct synthetic personas, interviews them in character (scales + open answers), and writes a Markdown report with scores, themes, and takeaways. Works worldwide for product research (pricing, messaging, features) and for playful use (game NPCs, fiction, dinner parties, debate panels, | Repo: tidak diketahui
+- **persona-lvndry** (custom) — Help users create, manage, and refine custom personas for Jazz agents. Use when the user wants to define a new communication style, character, or identity for an agent. | Repo: tidak diketahui
+- **perspective-illusion** (custom) — Make a looping illustrated 3D video in the Japanese perspective-illusion style (e.g. @garments__) of any place, such as a street, crossing, station, shop aisle, room, park or rooftop. A clean line-art scene squashed flat by a telephoto lens opens into deep perspective with dolly zooms, swings round | Repo: https://github.com/vibe-motion/skills
+- **pexels-automation** (custom) — Automate Pexels tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **PhantomBuster Automation** (custom) — Automate lead generation, web scraping, and social media data extraction workflows through PhantomBuster's cloud platform via Composio | Repo: tidak diketahui
+- **phone-number-verification** (custom) — Verify user phone numbers without SMS in an Android app using the Credential | Repo: tidak diketahui
+- **photography-ai** (custom) — Professional visual engineering for AI image and video: scaffold prompt method, photographic literacy, strategic negation, identity preservation. | Repo: tidak diketahui
+- **physics-sim** (custom) — Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris, and baked caches via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **piggy-automation** (custom) — Automate Piggy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pillow-pro** (custom) — Automate image processing in Python with Pillow for resizing, watermarking, thumbnails, and batch pipelines. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **piloterr-automation** (custom) — Automate Piloterr tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pilvio-automation** (custom) — Automate Pilvio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pingdom-automation** (custom) — Automate Pingdom tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pinterest-growth** (custom) — >- | Repo: tidak diketahui
+- **pipeline-crm-automation** (custom) — Automate Pipeline CRM tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pixel-art-style** (custom) — Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads. | Repo: https://github.com/arjun988/blender-skills
+- **pixel2motion** (custom) — Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and IoU optimized as high as reasonably possible without a fixed global threshold, then into a choreographed logo animation delivered as standalone JS-rendered HTML, applying Disney's | Repo: https://github.com/vibe-motion/skills
+- **place-discovery** (sistem) — Place Discovery | Repo: tidak diketahui
+- **placekey-automation** (custom) — Automate Placekey tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **placid-automation** (custom) — Automate Placid tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **plain-automation** (custom) — Automate Plain tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **plasmic-automation** (custom) — Automate Plasmic tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **platerecognizer-automation** (custom) — Automate Platerecognizer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **play-billing-library-version-upgrade** (custom) — Use this skill when upgrading or migrating an Android project from any | Repo: tidak diketahui
+- **play-policy-insights** (custom) — Automated auditor designed to verify Android applications against Google Play Policy domains. It cross-references static code analysis with Play Store declarations to generate deterministic compliance reports, identifying undeclared data collection, architectural risks, and missing disclosures acros | Repo: tidak diketahui
+- **playwright-recording** (custom) — Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows for Remotion videos. Triggers include recording a demo, capturing browser video, screen recording a website, or creating walkthrough footage. | Repo: tidak diketahui
+- **plisio-automation** (custom) — Automate Plisio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **podcast-production** (custom) — >- | Repo: tidak diketahui
+- **polygon-automation** (custom) — Automate Polygon tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **polygon-io-automation** (custom) — Automate Polygon IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **poptin-automation** (custom) — Automate Poptin tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **popups** (custom) — When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to show it: exit intent, email capture, scroll and time triggers, announcements. For forms and pages outside popups, see cro. | Repo: tidak diketahui
+- **postgrid-automation** (custom) — Automate Postgrid tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **postgrid-verify-automation** (custom) — Automate Postgrid Verify tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **poteto-help** (custom) — Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question. | Repo: tidak diketahui
+- **poteto-mode** (custom) — poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style. | Repo: tidak diketahui
+- **pptx** (custom) — Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks | Repo: tidak diketahui
+- **precoro-automation** (custom) — Automate Precoro tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **prerender-automation** (custom) — Automate Prerender tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pretext** (custom) — Build creative browser demos with DOM-free text layout. | Repo: tidak diketahui
+- **pricing** (custom) — When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For in-app upgrade screens, see paywalls. For offers on services, cou | Repo: tidak diketahui
+- **principle-attack-the-premise** (custom) — Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it. | Repo: tidak diketahui
+- **principle-boundary-discipline** (custom) — Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and keep business logic in pure functions. | Repo: tidak diketahui
+- **principle-build-the-lever** (custom) — Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script, generator, or a skill your subagents follow) instead of working by hand. The tool is the artifact a reviewer can rerun. | Repo: tidak diketahui
+- **principle-encode-lessons-in-structure** (custom) — Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction. Encode the rule as a lint, metadata flag, runtime check, or script instead of more text. | Repo: tidak diketahui
+- **principle-exhaust-the-design-space** (custom) — Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase. Build 2-3 competing prototypes and compare side by side before committing. | Repo: tidak diketahui
+- **principle-experience-first** (custom) — Apply when product, UX, or feature-scope tradeoffs come up. Choose user delight over implementation convenience; ship fewer polished features over more rough ones. | Repo: tidak diketahui
+- **principle-explain-the-number** (custom) — Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think. | Repo: tidak diketahui
+- **principle-fix-root-causes** (custom) — Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate. | Repo: tidak diketahui
+- **principle-foundational-thinking** (custom) — Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share. Get the data structures right so downstream code becomes obvious. | Repo: tidak diketahui
+- **principle-guard-the-context-window** (custom) — Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads. | Repo: tidak diketahui
+- **principle-laziness-protocol** (custom) — Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem. | Repo: tidak diketahui
+- **principle-make-operations-idempotent** (custom) — Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries. Converge to the same end state regardless of partial prior runs. | Repo: tidak diketahui
+- **principle-migrate-callers-then-delete-legacy-apis** (custom) — Apply when introducing a new internal API while old callers still exist. Migrate callers and delete the old API in the same wave instead of preserving compatibility layers. | Repo: tidak diketahui
+- **principle-minimize-reader-load** (custom) — Apply when reviewing or shaping code that's hard to trace. Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope. | Repo: tidak diketahui
+- **principle-model-the-domain** (custom) — Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files. | Repo: tidak diketahui
+- **principle-never-block-on-the-human** (custom) — Apply when tempted to ask 'should I do X?' on reversible work. | Repo: tidak diketahui
+- **principle-outcome-oriented-execution** (custom) — Apply during planned rewrites and migrations with explicit phase boundaries. Converge on the target architecture; don't preserve smooth intermediate states with throwaway compatibility code. | Repo: tidak diketahui
+- **principle-prove-it-works** (custom) — Apply after completing a task, before declaring done. Verify against the real artifact (run the feature, read the actual value, inspect the diff), not a proxy, self-report, or 'it compiles. | Repo: tidak diketahui
+- **principle-redesign-from-first-principles** (custom) — Apply when integrating a new requirement into an existing design. | Repo: tidak diketahui
+- **principle-separate-before-serializing-shared-state** (custom) — Apply when concurrent actors might write to the same file, branch, key, or state object. Eliminate the sharing first; serialize structurally only when one shared writer is a real invariant. | Repo: tidak diketahui
+- **principle-sequence-verifiable-units** (custom) — Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs. Break work into small units that each end in a verifiable state, check each before the next, and order delivery so the sequence proves itself to a reviewer. | Repo: tidak diketahui
+- **principle-subtract-before-you-add** (custom) — Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base. | Repo: tidak diketahui
+- **principle-test-behavior-not-implementation** (custom) — Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change. | Repo: tidak diketahui
+- **principle-type-system-discipline** (custom) — Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, brand semantic primitives, parse external data at boundaries, exhaust variants, derive from authoritative schemas. | Repo: tidak diketahui
+- **printautopilot-automation** (custom) — Automate Printautopilot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **printed-curtain-render** (custom) — Generate a browser-based p5.js curtain simulation that weaves user-supplied PNG, JPEG, or WebP artwork and optional text into individually moving strands. Use when users ask for an interactive curtain or thread simulation, artwork woven into cloth or ropes, image-bearing fabric motion, 可交互线帘/幕布, 图片织 | Repo: https://github.com/vibe-motion/skills
+- **prisma-automation** (custom) — Automate Prisma tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **prisma-client-api** (custom) — Prisma Client API reference covering model queries, filters, operators, and client methods. Use when writing database queries, using CRUD operations, filtering data, or configuring Prisma Client. Triggers on "prisma query", "findMany", "create", "update", "delete", "$transaction". | Repo: tidak diketahui
+- **Prismic Automation** (custom) — Automate headless CMS operations in Prismic -- query documents, search content, retrieve custom types, and manage repository refs through the Composio Prismic integration. | Repo: tidak diketahui
+- **proactive-work** (sistem) — Proactive Work | Repo: tidak diketahui
+- **procedural-fish-render** (custom) — Clone or update https://github.com/vibe-motion/procedural-fish and render procedural-fish animation to a video using the project's own render command. Use when the user asks to render 程序鱼/procedural fish, export a 程序鱼视频, or run procedural-fish Remotion rendering. | Repo: https://github.com/vibe-motion/skills
+- **procedural-modeling** (custom) — Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **process-street-automation** (custom) — Automate Process Street tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **procfu-automation** (custom) — Automate Procfu tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **product-marketing** (custom) — When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills on a new pr | Repo: tidak diketahui
+- **product-showcase** (custom) — Generate a comprehensive marketing website for a web app — multi-page with real screenshots, animated GIF walkthroughs, feature deep-dives, and workflow demonstrations. Browses the running app, captures screens and sequences, and produces a deployable site that actually teaches people what the produ | Repo: tidak diketahui
+- **Productboard Automation** (custom) — Automate product management workflows in Productboard -- manage features, notes, objectives, components, and releases through natural language commands. | Repo: tidak diketahui
+- **productlane-automation** (custom) — Automate Productlane tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **programmatic-seo** (custom) — When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-audit. For content planning, see content-strategy. | Repo: tidak diketahui
+- **project-bubble-automation** (custom) — Automate Project Bubble tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **project-docs** (custom) — Generate project documentation from codebase analysis — ARCHITECTURE.md, API_ENDPOINTS.md, DATABASE_SCHEMA.md. Reads source code, schema files, routes, and config to produce accurate, structured docs. Use when starting a project, onboarding contributors, or when docs are missing or stale. Triggers: | Repo: tidak diketahui
+- **project-health** (custom) — All-in-one project configuration and health management. Sets up new projects (settings.local.json, CLAUDE.md, .gitignore), audits existing projects (permissions, context quality, MCP coverage, leaked secrets, stale docs), tidies accumulated cruft, captures session learnings, and adds permission pres | Repo: tidak diketahui
+- **projected-hardware** (custom) — Provides instructions and workflows for accessing and managing hardware | Repo: tidak diketahui
+- **prompt-injection-defense** (custom) — >- | Repo: tidak diketahui
+- **proofly-automation** (custom) — Automate Proofly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **prop-artist** (custom) — Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop. | Repo: https://github.com/arjun988/blender-skills
+- **property-based-testing** (custom) — Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. Use whenever tests should cover a whole input domain instead of a hand-picked list of examples: encode/decode and serialize/deserialize pairs, parsers, ca | Repo: tidak diketahui
+- **proposal-writer** (custom) — Write a client proposal, quote, scope of work, or engagement letter for a service business. Covers project understanding, scope, timeline, pricing presentation, and terms. Use whenever the user asks for a proposal, quote, project proposal, client proposal, SOW, statement of work, engagement letter, | Repo: tidak diketahui
+- **prospecting** (custom) — When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the problem: buying signals, enrichment, verification, account research. Verify emails before a sequence, never scrape LinkedIn: define audiences in S | Repo: tidak diketahui
+- **prototype** (custom) — Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. | Repo: tidak diketahui
+- **prototype-pollution** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **prototype-pollution-advanced** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **proxiedmail-automation** (custom) — Automate Proxiedmail tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **psx-horror-style** (custom) — PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets. | Repo: https://github.com/arjun988/blender-skills
+- **public-relations** (custom) — When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (public relations, not pull requests). For directories, see directory-submiss | Repo: tidak diketahui
+- **pushbullet-automation** (custom) — Automate Pushbullet tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pushover-automation** (custom) — Automate Pushover tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **pycapcut** (custom) — Otomasi draft CapCut via Python (GuanYixuan/pyCapCut) — generate/edit file draft CapCut (track, teks, subtitle SRT, efek, transisi, template) dari skrip. Draft tetap harus dibuka & diexport manual di aplikasi CapCut desktop Windows. | Repo: tidak diketahui
+- **pyscenedetect** (custom) — Deteksi pergantian scene/cut dalam video (Breakthrough/PySceneDetect, CLI scenedetect) — split footage stok per scene, daftar timecode scene, simpan frame per scene. Pakai saat menyiapkan B-roll/footage untuk Shorts sejarah, dokumenter, dan affiliate. | Repo: tidak diketahui
+- **python-testing-patterns** (custom) — Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices. | Repo: tidak diketahui
+
+## Q
+
+- **qa-review** (custom) — Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **quaderno-automation** (custom) — Automate Quaderno tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **qualaroo-automation** (custom) — Automate Qualaroo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **quarterly-goals-copilot** (custom) — Keeps a small business's quarterly goals alive. Holds the quarter's objectives and key results, runs five-minute weekly check-ins, tracks each key result against its week-by-week trajectory, flags drift and unmapped work early, and builds the quarter-end retrospective from the owner's own notes. Use | Repo: tidak diketahui
+- **QuickBooks Automation** (custom) — QuickBooks Automation: manage invoices, customers, accounts, and payments in QuickBooks Online for streamlined bookkeeping | Repo: tidak diketahui
+
+## R
+
+- **r8-analyzer** (custom) — Analyzes Android build files and R8 keep rules to identify redundancies, | Repo: tidak diketahui
+- **race-condition** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **radar-automation** (custom) — Automate Radar tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **raffle-winner-picker** (custom) — Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with transparency. | Repo: tidak diketahui
+- **rafflys-automation** (custom) — Automate Rafflys tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ragic-automation** (custom) — Automate Ragic tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **raisely-automation** (custom) — Automate Raisely tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Ramp Automation** (custom) — Ramp Automation: manage corporate card transactions, reimbursements, users, and expense tracking via the Ramp platform | Repo: tidak diketahui
+- **ravenseotools-automation** (custom) — Automate Ravenseotools tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **re-amaze-automation** (custom) — Automate Re Amaze tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **realistic-style** (custom) — Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA game realism. | Repo: https://github.com/arjun988/blender-skills
+- **realphonevalidation-automation** (custom) — Automate Realphonevalidation tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **recall** (custom) — Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before start | Repo: tidak diketahui
+- **recallai-automation** (custom) — Automate Recallai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **recon-and-methodology** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **recon-for-sec** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **recruitee-automation** (custom) — Automate Recruitee tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **red-team** (custom) — Use when you need adversarial review of any artifact — design docs, implementation plans, code, PRs, or documentation. Iterates until clean or stagnation. | Repo: tidak diketahui
+- **red-teaming-analysis** (custom) — Use after a strategic assessment has been drafted and before it is finalised, especially before high-stakes decisions or when the analysis feels too clean. Triggers include "challenge this", "what could be wrong", "stress-test", "devil's advocate", "what would change my mind", or "what's the contrar | Repo: tidak diketahui
+- **reddit-marketing** (custom) — >- | Repo: tidak diketahui
+- **redesign-existing-projects** (custom) — Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS. | Repo: tidak diketahui
+- **references** (custom) | Repo: https://github.com/arjun988/blender-skills
+- **referrals** (custom) — When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch virality, see launch. For creator deals, | Repo: tidak diketahui
+- **refiner-automation** (custom) — Automate Refiner tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **reflect** (custom) — Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect. | Repo: tidak diketahui
+- **reflection-and-self-critique-loops** (custom) — Agent pattern where a generator LLM output is critiqued by a second pass (self or separate model) before being accepted, trading latency and tokens for correctness. | Repo: tidak diketahui
+- **reframe** (custom) — Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe. | Repo: tidak diketahui
+- **regex** (custom) — Build, explain, or debug a regular expression from a plain-English description, with worked examples and test cases. Use when the user says "write a regex", "regex for", "explain this regex", "why doesn't this pattern match", "match a pattern like", or pastes a regex and asks what it does. | Repo: tidak diketahui
+- **remarkety-automation** (custom) — Automate Remarkety tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **remember-products** (sistem) — Remember Products | Repo: tidak diketahui
+- **remote-retrieval-automation** (custom) — Automate Remote Retrieval tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **remotion** (custom) — Toolkit-specific Remotion patterns — custom transitions, shared components, and project conventions. For core Remotion framework knowledge (hooks, animations, rendering, etc.), see the `remotion-official` skill. | Repo: tidak diketahui
+- **remotion-3d-ticker** (custom) — Creates infinite 3D vertical scrolling ticker animations in Remotion. Use when you need to build a parallax gallery, infinite image scroll, multi-column continuous vertical scrolling effect, or a 3D photo wall (3D照片滚动墙 / 3D相册瀑布流). | Repo: https://github.com/vibe-motion/skills
+- **remotion-best-practices** (custom) — Router for all Remotion skills | Repo: https://github.com/remotion-dev/skills
+- **remotion-candlestick** (custom) — > | Repo: https://github.com/vibe-motion/skills
+- **remotion-captions** (custom) — Transcribing, displaying and animating captions | Repo: https://github.com/remotion-dev/skills
+- **remotion-create** (custom) — Create a new Remotion video | Repo: https://github.com/remotion-dev/skills
+- **remotion-docs** (custom) — Search Remotion documentation | Repo: https://github.com/remotion-dev/skills
+- **remotion-elements** (custom) — Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when given an Element page URL or an Element lib | Repo: https://github.com/remotion-dev/skills
+- **remotion-interactivity** (custom) — Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup. | Repo: https://github.com/remotion-dev/skills
+- **remotion-license** (custom) — Find Remotion license information, FAQs, terms, and where to buy a license. | Repo: https://github.com/remotion-dev/skills
+- **remotion-maps** (custom) — Remotion Map animation knowledge | Repo: https://github.com/remotion-dev/skills
+- **remotion-markup** (custom) — Content, animation and effects best practices | Repo: https://github.com/remotion-dev/skills
+- **remotion-multimedia** (custom) — Interacting with Mediabunny | Repo: https://github.com/remotion-dev/skills
+- **remotion-render** (custom) — Export a Remotion video, still image, or editable OpenTimelineIO timeline | Repo: https://github.com/remotion-dev/skills
+- **remotion-saas** (custom) — Build an app with Remotion | Repo: https://github.com/remotion-dev/skills
+- **remotion-studio** (custom) — Preview a Remotion video | Repo: https://github.com/remotion-dev/skills
+- **remotion-to-hyperframes** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **remotion-upgrade** (custom) — Upgrade Remotion, and related packages | Repo: https://github.com/remotion-dev/skills
+- **remotion-vinyl-player** (custom) — Creates an elegant, realistic Vinyl Record Player animation component for Remotion. Use when needing a music player UI, album showcase, or audio-visualizer interface in a video. (Keywords: 黑胶唱片, 音乐播放器, 唱片机, 专辑展示, 音频可视化) | Repo: https://github.com/vibe-motion/skills
+- **remove-bg-automation** (custom) — Automate Remove Bg tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **renderform-automation** (custom) — Automate Renderform tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **rendering** (custom) — Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validation via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **rental-property** (custom) — > | Repo: tidak diketahui
+- **repairshopr-automation** (custom) — Automate Repairshopr tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Replicate Automation** (custom) — Automate Replicate AI model operations -- run predictions, upload files, inspect model schemas, list versions, and manage prediction history via the Composio MCP integration. | Repo: tidak diketahui
+- **reply-automation** (custom) — Automate Reply tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **reply-io-automation** (custom) — Automate Reply IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **repurpose-content** (custom) — Fan out a single piece of content into every derivative format — clips, thread, newsletter, carousel, quotes, cross-platform variants | Repo: tidak diketahui
+- **request-smuggling** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **resend-automation** (custom) — Automate Resend tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **respond-io-automation** (custom) — Automate Respond IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **restaurant-reservations** (sistem) — Restaurant Reservations | Repo: tidak diketahui
+- **restore-credentials** (custom) — Provides knowledge and workflows to implement Android's Restore Credentials | Repo: tidak diketahui
+- **resume-cover-letter** (custom) — Write a resume / CV or cover letter tailored to a specific role. Handles regional format differences (AU/NZ, US, UK), ATS-friendly formatting, achievement-focused bullets, and cover letter structure. Use whenever the user mentions a job application, resume, CV, cover letter, career document, applyin | Repo: tidak diketahui
+- **retailed-automation** (custom) — Automate Retailed tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **retellai-automation** (custom) — Automate Retellai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **retently-automation** (custom) — Automate Retently tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **retopology** (custom) — Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow. Use after sculpting or high-poly modeling before rigging and UV work in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **retro-16bit-style** (custom) — Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity. | Repo: https://github.com/arjun988/blender-skills
+- **retro-8bit-style** (custom) — Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints. | Repo: https://github.com/arjun988/blender-skills
+- **rev-ai-automation** (custom) — Automate Rev AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **reverse-any-video** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **reverse-engineer-marketing** (custom) — When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic from public data, archives, job posts, reviews, and their funnel, compared with the user's data, ending in plays routed to other skills. Als | Repo: tidak diketahui
+- **reverse-shell-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **review-animations** (custom) — Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned. | Repo: tidak diketahui
+- **review-owasp-security** (custom) — Reviews code against OWASP MASVS (Mobile Application Security Verification Standard) controls. Use when user says "security review", "check for vulnerabilities", "OWASP audit", or when code handles sensitive data, authentication, networking, local storage, or deep links. Reports findings as PASS / W | Repo: tidak diketahui
+- **reviews-retros-reflection** (custom) — Facilitates structured team reflection through retrospectives, post-mortems, after-action reviews, and weekly/quarterly reviews, producing root cause analysis and SMART action items with psychological safety. Use when conducting sprint retrospectives, project post-mortems, weekly reviews, quarterly | Repo: tidak diketahui
+- **revolt-automation** (custom) — Automate Revolt tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **revops** (custom) — When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff, pipeline stages, CRM automation. For outbound copy, see cold-email. For email flows, see emails. | Repo: tidak diketahui
+- **rigging** (custom) — Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **ring_central-automation** (custom) — Automate RingCentral tasks via Rube MCP (Composio): calls, messages, meetings, and unified communications. Always search tools first for current schemas. | Repo: tidak diketahui
+- **RingCentral Automation** (custom) — RingCentral automation via Rube MCP -- toolkit not currently available in Composio; no RING_CENTRAL_ tools found | Repo: tidak diketahui
+- **rippling-automation** (custom) — Automate Rippling tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ritekit-automation** (custom) — Automate Ritekit tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **rkvst-automation** (custom) — Automate Rkvst tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **roadmap** (custom) — Plan and execute entire application builds. Generates phased delivery roadmaps, then executes them autonomously — phase by phase, committing at milestones, deploying, testing, and continuing until done or stuck. Modes: plan (generate roadmap), start (begin executing), resume (continue from where you | Repo: tidak diketahui
+- **rocketlane-automation** (custom) — Automate Rocketlane tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **roleplay** (custom) — Create persistent characters, run practice scenarios, and track progress across roleplay sessions with activation control and structured feedback. | Repo: tidak diketahui
+- **rootly-automation** (custom) — Automate Rootly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **rosette-text-analytics-automation** (custom) — Automate Rosette Text Analytics tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **route4me-automation** (custom) — Automate Route4me tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **rsa-attack-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **ruler-progress-render** (custom) — Clone or update https://github.com/sxhzju/ruler-progress-animator and render a ruler progress video with default parameters. Use when users ask for requests like "绘制个尺子进度条", "做个尺子进度动画", "渲染 ruler progress", or ask to export the default demo video from this project. | Repo: https://github.com/vibe-motion/skills
+- **runbook-authoring-operational-incident** (custom) — Runbook authoring in operational and incident flavours, blameless postmortem framework, severity definitions, status page playbook, incident comms templates, and on call hygiene. Use when authoring or maintaining operational or incident runbooks, postmortems, or on call procedures. | Repo: tidak diketahui
+
+## S
+
+- **safetyculture-automation** (custom) — Automate Safetyculture tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sage-automation** (custom) — Automate Sage tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sales-enablement** (custom) — When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see competitors. For buyer research, see cus | Repo: tidak diketahui
+- **salesforce-marketing-cloud-automation** (custom) — Automate Salesforce Marketing Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **salesforce-service-cloud-automation** (custom) — Automate Salesforce Service Cloud tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **salesmate-automation** (custom) — Automate Salesmate tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sam2** (custom) — Meta Segment Anything Model 2 (SAM 2 / SAM 2.1) — promptable segmentation & tracking objek di gambar/video. Gunakan untuk masking/cutout objek dari footage stok, isolasi subjek untuk komposit/teks di belakang subjek, atau tracking objek antar-frame. Butuh GPU (jalur Colab T4); jangan jalan di mesin | Repo: tidak diketahui
+- **saml-sso-assertion-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **sandbox-escape-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **sap-successfactors-automation** (custom) — Automate SAP SuccessFactors tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **satismeter-automation** (custom) — Automate Satismeter tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **scene-assembly** (custom) — Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization, and set assembly via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **scheduling** (sistem) — Scheduling | Repo: tidak diketahui
+- **schema** (custom) — When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns Google rich results), Search Console errors. For broader SEO, see seo-audit. For AI searc | Repo: tidak diketahui
+- **sci-fi-punk-worlds** (custom) — Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, and clockpunk. | Repo: https://github.com/arjun988/blender-skills
+- **scrape-do-automation** (custom) — Automate Scrape Do tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **scrapegraph-ai-automation** (custom) — Automate Scrapegraph AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **scrapfly-automation** (custom) — Automate Scrapfly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **scrapingant-automation** (custom) — Automate Scrapingant tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **scrapingbee-automation** (custom) — Automate Scrapingbee tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **screen-recorder** (custom) — Capture professional screen recordings with setup, narration, editing, and delivery best practices. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **screenshot-fyi-automation** (custom) — Automate Screenshot Fyi tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **screenshotone-automation** (custom) — Automate Screenshotone tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sculpting** (custom) — Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **seat-geek-automation** (custom) — Automate Seat Geek tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **security-and-hardening** (custom) — Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, | Repo: tidak diketahui
+- **securitytrails-automation** (custom) — Automate Securitytrails tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **segmetrics-automation** (custom) — Automate Segmetrics tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **seismic-automation** (custom) — Automate Seismic tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **self-awareness** (sistem) — Self-Awareness | Repo: tidak diketahui
+- **self-improving** (custom) — Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use when (1) a command, tool, API, or operation fails; (2) the user corrects you or rejects your work; (3) you realize your knowledge is outdated or in | Repo: tidak diketahui
+- **semanticscholar-automation** (custom) — Automate Semanticscholar tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **SEMrush Automation** (custom) — Automate SEO analysis with SEMrush -- research keywords, analyze domain organic rankings, audit backlinks, assess keyword difficulty, and discover related terms through the Composio SEMrush integration. | Repo: tidak diketahui
+- **sendbird-ai-chabot-automation** (custom) — Automate Sendbird AI Chabot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sendbird-automation** (custom) — Automate Sendbird tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sendfox-automation** (custom) — Automate Sendfox tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sendlane-automation** (custom) — Automate Sendlane tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sendloop-automation** (custom) — Automate Sendloop tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sendspark-automation** (custom) — Automate Sendspark tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sensibo-automation** (custom) — Automate Sensibo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **seo-audit** (custom) — When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start here when someone just says their SEO is b | Repo: tidak diketahui
+- **seo-local-business** (custom) — Generate complete SEO setup for local business websites — HTML head tags, JSON-LD LocalBusiness schema, robots.txt, sitemap.xml. Australian-optimised with +61 phone, ABN, suburb patterns. Use whenever the user wants SEO for a local business (tradesman, café, clinic, agency, retailer), needs JSON-LD | Repo: tidak diketahui
+- **seqera-automation** (custom) — Automate Seqera tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **serpapi-automation** (custom) — Automate Serpapi tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **serpdog-automation** (custom) — Automate Serpdog tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **serply-automation** (custom) — Automate Serply tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **servicem8-automation** (custom) — Automate Servicem8 tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **set-dressing** (custom) — Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **setup-api-key** (custom) — Guides users through setting up an ElevenLabs API key for ElevenLabs MCP tools. Use when the user needs to configure an ElevenLabs API key, when ElevenLabs tools fail due to missing API key, or when the user mentions needing access to ElevenLabs. First checks whether ELEVENLABS_API_KEY is already co | Repo: tidak diketahui
+- **setup-pstack** (custom) — Configure which models pstack uses per role. Detects available models and writes the current runtime's override sheet. Use for /setup-pstack, "configure pstack models", changing pstack's model choices, or turning the SessionStart hook on or off. | Repo: tidak diketahui
+- **sevdesk-automation** (custom) — Automate Sevdesk tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **shadcn-ui** (custom) — Install and configure shadcn/ui components for React projects. Guides component selection, installation order, dependency management, customisation with semantic tokens, and common UI recipes (forms, data tables, navigation, modals). Use after tailwind-theme-builder has set up the theme infrastructu | Repo: tidak diketahui
+- **shader-glsl** (custom) — This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve, displacement, glitch)", "add distortion or chromatic aberration", "build an SDF shape shader", "wire up a Three.js ShaderMaterial with uni | Repo: tidak diketahui
+- **share-ideas** (sistem) — Share ideas | Repo: tidak diketahui
+- **share_point-automation** (custom) — Automate SharePoint tasks via Rube MCP (Composio): document libraries, sites, lists, and content management. Always search tools first for current schemas. | Repo: tidak diketahui
+- **SharePoint Automation** (custom) — SharePoint Automation: manage sites, lists, documents, folders, pages, and search content across SharePoint and OneDrive | Repo: tidak diketahui
+- **sharpen** (custom) — Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen. | Repo: tidak diketahui
+- **ship-learn-next** (custom) — Transform learning content (like YouTube transcripts, articles, tutorials) into actionable implementation plans using the Ship-Learn-Next framework. Use when user wants to turn advice, lessons, or educational content into concrete action steps, reps, or a learning quest. | Repo: tidak diketahui
+- **shipengine-automation** (custom) — Automate Shipengine tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **shipping-and-launch** (custom) — Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy. | Repo: tidak diketahui
+- **shopping** (sistem) — Shopping | Repo: tidak diketahui
+- **short-io-automation** (custom) — Automate Short IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **short-menu-automation** (custom) — Automate Short Menu tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Shortcut Automation** (custom) — Automate project management workflows in Shortcut -- create stories, manage tasks, track epics, and organize workflows through natural language commands. | Repo: tidak diketahui
+- **shorten-rest-automation** (custom) — Automate Shorten Rest tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **shortpixel-automation** (custom) — Automate Shortpixel tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **shotstack-automation** (custom) — Automate Shotstack tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **show-me-your-work** (custom) — Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human review | Repo: tidak diketahui
+- **sidetracker-automation** (custom) — Automate Sidetracker tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **signaturely-automation** (custom) — Automate Signaturely tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **signpath-automation** (custom) — Automate Signpath tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **signup** (custom) — When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and drop-off before an account exists. For what happens after signup, see onboarding. For lead forms that don't create an account, see cro. | Repo: tidak diketahui
+- **signwell-automation** (custom) — Automate Signwell tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **similarweb-digitalrank-api-automation** (custom) — Automate SimilarWeb tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **similarweb_digitalrank_api-automation** (custom) — Automate SimilarWeb tasks via Rube MCP (Composio): website traffic, rankings, and digital market intelligence. Always search tools first for current schemas. | Repo: tidak diketahui
+- **simla-com-automation** (custom) — Automate Simla Com tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **simple-analytics-automation** (custom) — Automate Simple Analytics tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **simplesat-automation** (custom) — Automate Simplesat tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **site-architecture** (custom) — When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see schema. | Repo: tidak diketahui
+- **sitespeakai-automation** (custom) — Automate Sitespeakai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **sketch-concept** (custom) — Draw a hand-drawn SVG illustration that explains one technical mechanism or data insight — architecture, concurrency, storage, caching, queues, retries — for a blog post, doc, or slide. Use when asked for an illustration, a hand-drawn or Excalidraw-style visual, or a picture that makes one engineeri | Repo: tidak diketahui
+- **skill-creator** (custom) — Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations. | Repo: tidak diketahui
+- **skill-retro** (custom) — Use when the user wants their skills graded from real session history, asks which installed skills actually work, or wants evidence-backed skill edits. Collects local sessions with collect_sessions.py, scores them against two rubrics and gates edits with score_aggregator.py. | Repo: tidak diketahui
+- **skill-security-auditor** (custom) — Use before installing any skill or plugin from an untrusted source, or when asked if a skill is safe. Scans scripts, SKILL.md and dependencies for exfiltration, dangerous calls and prompt injection with skill_security_auditor.py. | Repo: tidak diketahui
+- **skill-share** (custom) — A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration and skill discovery. | Repo: tidak diketahui
+- **skyfire-automation** (custom) — Automate Skyfire tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **slack-gif-creator** (custom) — Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and composable animation primitives. This skill applies when users request animated GIFs or emoji animations for Slack from descriptions like "make me a GIF for Slack of X doing Y". | Repo: tidak diketahui
+- **slackbot-automation** (custom) — Automate Slackbot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **slideshow** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **smart-contract-vulnerabilities** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **smartproxy-automation** (custom) — Automate Smartproxy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **smartrecruiters-automation** (custom) — Automate Smartrecruiters tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **smb-product-shots** (sistem) — Product shots | Repo: tidak diketahui
+- **sms** (custom) — When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails. For phone capture popups, see popups. | Repo: tidak diketahui
+- **sms-alert-automation** (custom) — Automate SMS Alert tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **smtp2go-automation** (custom) — Automate Smtp2go tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **smugmug-automation** (custom) — Automate Smugmug tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Snowflake Automation** (custom) — Automate Snowflake data warehouse operations -- list databases, schemas, and tables, execute SQL statements, and manage data workflows via the Composio MCP integration. | Repo: tidak diketahui
+- **social** (custom) — When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, | Repo: tidak diketahui
+- **social-captions** (custom) — | | Repo: tidak diketahui
+- **social-content-performance** (sistem) — Social Content Performance | Repo: tidak diketahui
+- **social-creative-builder** (custom) — Use when the user asks to "turn this idea into posts for every platform", "write the X thread / LinkedIn post / 小红书 note", or "spec the carousel slides"; turns one idea into N platform-native ready-to-paste packages — post/thread, caption, Threads text, 小红书 note, link post with first-comment placeme | Repo: tidak diketahui
+- **social-media-designer** (custom) — Design scroll-stopping social content with platform specs, hooks, carousels, and brand consistency. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **social-media-posts** (custom) — Create platform-specific social media posts for LinkedIn, Facebook, Instagram, and Reddit. Handles character limits, hashtag strategies, hook placement, and image specs per platform. Works from scratch, from existing content (blog, newsletter, announcement), or as a multi-platform campaign. Produces | Repo: tidak diketahui
+- **social-publishing** (sistem) — Social Publishing | Repo: tidak diketahui
+- **social-thread-creator** (custom) — Use when writing Twitter/X threads or LinkedIn carousels. Helps structure engaging multi-post content with hooks, flow, and calls-to-action that drive engagement. | Repo: tidak diketahui
+- **social_publishing_video_fallback** (custom) — Scheduled Video Publishing Audit and Fallback | Repo: tidak diketahui
+- **socratic-tutor** (custom) — Structured Socratic tutoring when the user explicitly asks to be taught, quizzed, or drilled to mastery on a topic: diagnostic placement, a skill map with levels 0-5, spaced review, and a final assessment. Trigger phrases: 'teach me', 'tutor me', 'quiz me', 'drill me', 'help me master'. Not for one- | Repo: tidak diketahui
+- **songwriting-and-ai-music** (custom) — Songwriting craft and Suno AI music prompts. | Repo: tidak diketahui
+- **sound-design-foley** (custom) — Provider-independent sound design and Foley direction for generated media. Use when an agent must plan, prompt, source, generate, edit, mix, hand off, repair, or QA sound effects, Foley, ambience, impacts, transitions, UI/product audio, emotional sound design, or accessibility-safe captions for vide | Repo: tidak diketahui
+- **sound-effects** (custom) — Generate sound effects from text descriptions using ElevenLabs. Use when creating sound effects, generating audio textures, producing ambient sounds, cinematic impacts, UI sounds, or any audio that isn't speech. Supports looping, duration control, and prompt influence tuning. | Repo: tidak diketahui
+- **source-driven-development** (custom) — Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from outdated patterns. Use when building with any framework or library where correctness | Repo: tidak diketahui
+- **sourcegraph-automation** (custom) — Automate Sourcegraph tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **speech-to-text** (custom) — Transcribe audio to text using ElevenLabs Scribe v2. Use when converting audio/video to text, generating subtitles, transcribing meetings, or processing spoken content. | Repo: tidak diketahui
+- **splitwise-automation** (custom) — Automate Splitwise tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **spoken-audio** (sistem) — Spoken Audio | Repo: tidak diketahui
+- **spoki-automation** (custom) — Automate Spoki tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **spondyr-automation** (custom) — Automate Spondyr tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Spotify Automation** (custom) — Automate Spotify workflows including playlist management, music search, playback control, and user profile access via Composio | Repo: tidak diketahui
+- **spotlightr-automation** (custom) — Automate Spotlightr tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **spreadsheet-model-auditor** (custom) — Audits business spreadsheet models (.xlsx, .xlsm, or Google Sheets exported to .xlsx) for structural integrity errors and explains each fix -- budgets, forecasts, pricing models, commission calculators, FP&A packs, ops trackers, not only banking models. A manual inspection checklist finds hardcoded | Repo: tidak diketahui
+- **sqli-sql-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **sslmate-cert-spotter-api-automation** (custom) — Automate Sslmate Cert Spotter API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ssrf-server-side-request-forgery** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **ssti-server-side-template-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **stable-audio-3** (custom) — Stable Audio 3 (Stability AI) — text-to-audio/music/SFX stereo 44.1kHz; Small-Music & Small-SFX 433M maks 120 dtk bisa CPU, Medium 1.4B maks 380 dtk GPU. Pakai untuk musik latar & SFX orisinal bebas klaim copyright. Kode MIT, weights Stability AI Community License (komersial gratis di bawah revenue | Repo: tidak diketahui
+- **stack-exchange-automation** (custom) — Automate Stack Exchange tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **stack-overflow-and-rop** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **stannp-automation** (custom) — Automate Stannp tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **starton-automation** (custom) — Automate Starton tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **statechart** (custom) — Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. The report gives the shortest path to each state that breaks a rule. Use for /statechart, or to show a bug as a path through states. | Repo: tidak diketahui
+- **statuscake-automation** (custom) — Automate Statuscake tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **steganography-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **stop-motion-craft-style** (custom) — Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues. | Repo: https://github.com/arjun988/blender-skills
+- **store-operations** (sistem) — Store Operations | Repo: tidak diketahui
+- **storeganise-automation** (custom) — Automate Storeganise tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **storerocket-automation** (custom) — Automate Storerocket tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **stormglass-io-automation** (custom) — Automate Stormglass IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **storyboard-artist** (custom) — Visualize scripts and concepts with storyboards covering shot composition, pacing, and camera language. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **storyboard-previsualization** (custom) — Provider-independent storyboard and previsualization direction for AI agents turning briefs, scripts, treatments, ads, films, social videos, and generated-media concepts into shot-by-shot boards, animatics, previs plans, camera/blocking/movement direction, reference packs, AI image/video prompt plan | Repo: tidak diketahui
+- **strategy-document** (custom) — Write structured strategic documents for small and medium businesses: SWOT analyses, lean business plans, OKRs, competitive analyses. Each mode has a defined structure and quality bar. Use whenever a business asks to articulate strategy, set goals, analyse competition, plan for growth, do a SWOT, wr | Repo: tidak diketahui
+- **strava-automation** (custom) — Automate Strava tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **streamtime-automation** (custom) — Automate Streamtime tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **studio-script** (custom) — The scriptwriter of the creator's videos - short-form scripts (YouTube Shorts, TikTok, Instagram Reels, 30 to 60 s) in their own voice from video-agent/voice.md, each on a concept proven by the niche's outliers, with 3 scored hooks from 22 formulas, a re-hook, triggers, offer proximity, quality gate | Repo: tidak diketahui
+- **style-sampling** (custom) | Repo: https://github.com/heygen-com/hyperframes
+- **stylized-style** (custom) — Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects. | Repo: https://github.com/arjun988/blender-skills
+- **subdomain-takeover** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **subscription-status** (sistem) — Subscription Status | Repo: tidak diketahui
+- **subtitle-pro** (custom) — Create accurate subtitles and captions with timing, formatting standards, SRT/VTT workflows, and QC. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **supabase-postgres-best-practices** (custom) — Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RLS | Repo: tidak diketahui
+- **supadata-automation** (custom) — Automate Supadata tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **superchat-automation** (custom) — Automate Superchat tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **supply-chain-risk-auditor** (custom) — Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or archived upstreams, npm publisher concentration, and install-time script execution. Use when asked to audit dependencies, assess supply-chain or third-pa | Repo: tidak diketahui
+- **supportbee-automation** (custom) — Automate Supportbee tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **supportivekoala-automation** (custom) — Automate Supportivekoala tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **survey_monkey-automation** (custom) — Automate SurveyMonkey tasks via Rube MCP (Composio): surveys, responses, collectors, and survey analytics. Always search tools first for current schemas. | Repo: tidak diketahui
+- **SurveyMonkey Automation** (custom) — Automate SurveyMonkey survey creation, response collection, collector management, and survey discovery through natural language commands | Repo: tidak diketahui
+- **svix-automation** (custom) — Automate Svix tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **swarm** (custom) — Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration. | Repo: tidak diketahui
+- **symbolic-execution-tools** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **symmetric-cipher-attacks** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **sympla-automation** (custom) — Automate Sympla tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **synthflow-ai-automation** (custom) — Automate Synthflow AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **systematic-debugging** (custom) — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | Repo: tidak diketahui
+
+## T
+
+- **taggun-automation** (custom) — Automate Taggun tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tailored-resume-generator** (custom) — Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances | Repo: tidak diketahui
+- **tailwind-design-system** (custom) — Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns. | Repo: tidak diketahui
+- **tailwind-theme-builder** (custom) — Set up Tailwind v4 + shadcn/ui themed UI with dark mode. Install deps, configure CSS variables via @theme inline, wire dark mode toggle, verify. Use whenever the user mentions Tailwind v4, setting up Tailwind theming, shadcn/ui colours, dark mode, or troubleshooting colours not working, tw-animate-c | Repo: tidak diketahui
+- **talenthr-automation** (custom) — Automate Talenthr tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tally-automation** (custom) — Automate Tally tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tapfiliate-automation** (custom) — Automate Tapfiliate tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tapform-automation** (custom) — Automate Tapform tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tariff-impact-analyzer** (custom) — Reads a small business's product list against the tariff rates the owner pastes in, shows the landed-cost and margin change per line, ranks the reprice, re-source and requalify moves, and drafts the supplier and customer letters. Use for: A product-by-product read of what this month's tariffs do to | Repo: tidak diketahui
+- **task-management** (sistem) — Task Management | Repo: tidak diketahui
+- **tavily-automation** (custom) — Automate Tavily tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tax-prep** (custom) — > | Repo: tidak diketahui
+- **taxjar-automation** (custom) — Automate Taxjar tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tdd** (custom) — Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target. Skip when the test path is unclear, expensive, integration-heavy, or not requested. | Repo: tidak diketahui
+- **teach** (custom) — Explain a body of work plainly so a person actually understands it. Runs the `how` and `why` skills and weaves what they find into one clear explanation. Use for 'teach me this', 'help me really understand X', 'explain this change or subsystem to me'. | Repo: tidak diketahui
+- **team-update** (custom) — Post project updates to team chat, gather feedback, triage responses, and plan next steps. Adapts to available tools (chat, git, issues, tasks). First run discovers tools and saves a playbook; subsequent runs execute from the playbook. Trigger with 'team update', 'post update', 'sync with team', 'st | Repo: tidak diketahui
+- **teamcamp-automation** (custom) — Automate Teamcamp tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **technical-writing** (custom) — Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages. | Repo: tidak diketahui
+- **telnyx-automation** (custom) — Automate Telnyx tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **teltel-automation** (custom) — Automate Teltel tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **template-skill** (custom) — Replace with description of the skill and when Claude should use it. | Repo: tidak diketahui
+- **templated-automation** (custom) — Automate Templated tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **test-app-automation** (custom) — Automate Test App tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **test-driven-development** (custom) — Use when implementing any feature or bugfix, before writing implementation code | Repo: tidak diketahui
+- **testing-setup** (custom) — Analyze and create a testing strategy for Android apps - install testing | Repo: tidak diketahui
+- **text-to-pdf-automation** (custom) — Automate Text To PDF tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **text-to-speech** (custom) — | | Repo: tidak diketahui
+- **textcortex-automation** (custom) — Automate Textcortex tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **textit-automation** (custom) — Automate Textit tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **textrazor-automation** (custom) — Automate Textrazor tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **texture-workflow** (custom) — Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **thanks-io-automation** (custom) — Automate Thanks IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **the-odds-api-automation** (custom) — Automate The Odds API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **theme-factory** (custom) — Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly. | Repo: tidak diketahui
+- **thermo-nuclear-code-quality-review** (custom) — Run an extremely strict maintainability review for abstraction quality, giant files, and spaghetti-condition growth. Use for a thermo-nuclear code quality review, thermonuclear review, deep code quality audit, or especially harsh maintainability review. | Repo: tidak diketahui
+- **thermo-nuclear-review** (custom) — Comprehensive security and correctness audit of a branch's changes. Use for thermo nuclear, thermonuclear, or deep review requests, or branch/PR diff audits focused on bugs, breaking changes, security issues, devex regressions, and feature-gate leaks. | Repo: tidak diketahui
+- **thermos** (custom) — Launch both thermo-nuclear review subagents in parallel, then synthesize their findings. Use for thermos, double thermo review, or combined bug/security and code-quality branch audits. | Repo: tidak diketahui
+- **threads-growth** (custom) — >- | Repo: tidak diketahui
+- **threejs-3d-generator** (custom) — Generate, texture, rig, animate, decimate, convert, and download 3D assets for Three.js games via the Tripo OpenAPI v3. Use for text-to-3D, image-to-3D, game-ready GLB/FBX hero characters, creatures, vehicles, buildings, props, weapons, auto-rigging, animation retargeting, model retexturing, and sma | Repo: tidak diketahui
+- **threejs-aaa-graphics-builder** (custom) — Upgrade Three.js games from prototype visuals to premium browser graphics: art-direction critique, procedural hero/world model kits, PBR material and texture libraries, lighting and shadows, surface shaders (onBeforeCompile, skies, HDR bloom), LOD/instancing, render budgets, and the 10-category visu | Repo: tidak diketahui
+- **threejs-aaa-vfx-builder** (custom) — Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Covers 5-beat choreography, anti-circle 3D topology diversity, 2-pass HDR DepthTexture soft particles and contact rims, procedural noise/curl-flow | Repo: tidak diketahui
+- **threejs-animation** (custom) — This skill should be used when the user asks to "build a 3D hero section or WebGL background", "animate a Three.js scene", "play or crossfade GLTF animation clips", "move/lerp the camera or link it to scroll", "render thousands of objects with InstancedMesh", "set up React Three Fiber (R3F) motion", | Repo: tidak diketahui
+- **threejs-audio-generator** (custom) — Generate, convert, clean, and integrate audio for Three.js browser games with ElevenLabs: sound effects, looping ambience, music tracks and loops (menu, gameplay, boss, victory/defeat stingers), UI sounds, impact/weapon/vehicle audio, creature and boss stingers, announcer and dialogue TTS, voice con | Repo: tidak diketahui
+- **threejs-debug-profiler** (custom) — Debug and profile Three.js browser games: blank canvases, HDR bloom NaN blackouts, composer/depth feedback bugs, render and runtime errors, asset and audio loading, animation/retargeting bugs, resize, mobile input, plus performance profiling of draw calls, triangles, textures, memory, shader/VFX/pos | Repo: tidak diketahui
+- **threejs-earth-render** (custom) — Clone or update https://github.com/vibe-motion/threejs-earth and render the Three.js Earth route animation with Puppeteer frame capture. Use when users ask for 三维地球航线动画, Three.js Earth, 地球飞线, globe route animation, or exporting an Earth GIF/MP4/PNG sequence. | Repo: https://github.com/vibe-motion/skills
+- **threejs-fundamentals** (custom) — Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configuring renderers, managing object hierarchies, or working with transforms. | Repo: tidak diketahui
+- **threejs-game-director** (custom) — Entrypoint for building, upgrading, and finishing Three.js browser games. Routes work across the nine sibling threejs-* skills for gameplay, graphics, AAA VFX, UI, 3D/image/audio generation, debugging, and release. Use for any request to build, upgrade, polish, or ship a Three.js game as a whole, fr | Repo: tidak diketahui
+- **threejs-game-ui-designer** (custom) — Design premium Three.js game UI: HUDs, menus, overlays, pause/win/lose screens, settings, icon controls, touch UI, typography, responsive layout, safe areas, text fit, and UI/world cohesion. Use for HUD and overlay layout or styling; not for 3D scene rendering, shaders, or VFX (threejs-aaa-graphics- | Repo: tidak diketahui
+- **threejs-gameplay-systems** (custom) — Build and iterate playable Three.js game systems: starter scaffold, architecture, design briefs, core loops, level and encounter design, entities, input, camera, collision and physics, scoring, objectives, and kinesthetic game feel (hitstop, trauma shake, FOV punch, squash-stretch). Use for first pl | Repo: tidak diketahui
+- **threejs-geometry** (custom) — Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertices, building custom meshes, or optimizing with instanced rendering. | Repo: tidak diketahui
+- **threejs-image-generator** (custom) — Generate and edit 2D image assets for Three.js games with Google's Gemini image API: concept sheets, image-to-3D inputs, texture and material references, sky and background plates, decals, logos, icons, GUI art, title and menu art, and marketing stills. Use for 2D asset creation or image editing; no | Repo: tidak diketahui
+- **threejs-interaction** (custom) — Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling user input, implementing click detection, adding camera controls, or creating interactive 3D experiences. | Repo: tidak diketahui
+- **threejs-lighting** (custom) — Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring shadows, setting up IBL, or optimizing lighting performance. | Repo: tidak diketahui
+- **threejs-loaders** (custom) — Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR environments, or managing loading progress. | Repo: tidak diketahui
+- **threejs-materials** (custom) — Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with textures, creating custom shaders, or optimizing material performance. | Repo: tidak diketahui
+- **threejs-postprocessing** (custom) — Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders. | Repo: tidak diketahui
+- **threejs-qa-release** (custom) — Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual regression baselines, canvas-pixel inspection with measured metrics, and release risk reports. | Repo: tidak diketahui
+- **threejs-shaders** (custom) — Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing fragment shaders, or extending built-in materials. | Repo: tidak diketahui
+- **threejs-textures** (custom) — Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, HDR environments, or texture optimization. | Repo: tidak diketahui
+- **thumbnail-design** (custom) — >- | Repo: tidak diketahui
+- **thumbnail-maker** (custom) — Design high-CTR video thumbnails with composition, text, emotion, and platform-specific optimization. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **ticketmaster-automation** (custom) — Automate Ticketmaster tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ticktick-automation** (custom) — Automate Ticktick tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tiktok-photo-mode** (custom) — >- | Repo: tidak diketahui
+- **tiktok-script** (custom) — Use when the user says 'TikTok script', 'TikTok video', 'Reels script', 'Shorts script', 'short-form video', or wants to create a script for vertical short-form video content. | Repo: tidak diketahui
+- **timecamp-automation** (custom) — Automate Timecamp tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **timekit-automation** (custom) — Automate Timekit tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **timelinesai-automation** (custom) — Automate Timelinesai tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **timelink-automation** (custom) — Automate Timelink tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **timely-automation** (custom) — Automate Timely tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tinyurl-automation** (custom) — Automate Tinyurl tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tisane-automation** (custom) — Automate Tisane tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Toggl Automation** (custom) — Automate time tracking workflows in Toggl Track -- create time entries, manage projects, clients, tags, and workspaces through natural language commands. | Repo: tidak diketahui
+- **token-metrics-automation** (custom) — Automate Token Metrics tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tomba-automation** (custom) — Automate Tomba tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tomtom-automation** (custom) — Automate Tomtom tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **toneden-automation** (custom) — Automate Toneden tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **tpscheck-automation** (custom) — Automate Tpscheck tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **traffic-analysis-pcap** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **transcribe-recordings** (sistem) — Transcribe Recordings | Repo: tidak diketahui
+- **translation** (sistem) — Translation | Repo: tidak diketahui
+- **triggercmd-automation** (custom) — Automate Triggercmd tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **trip-planning** (sistem) — Trip Planning | Repo: tidak diketahui
+- **trip-transport** (sistem) — Trip Transport | Repo: tidak diketahui
+- **tripadvisor-content-api-automation** (custom) — Automate TripAdvisor tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **troubleshooting** (custom) — Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list_pages, new_page, or navigate_page fail, or when the server initialization fails. | Repo: tidak diketahui
+- **tunneling-and-pivoting** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **turbot-pipes-automation** (custom) — Automate Turbot Pipes tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **turso-automation** (custom) — Automate Turso tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **twelve-data-automation** (custom) — Automate Twelve Data tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **twitch-automation** (custom) — Automate Twitch tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **twitter-algorithm-optimizer** (custom) — Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit user tweets to improve engagement and visibility based on how the recommendation system ranks content. | Repo: tidak diketahui
+- **twocaptcha-automation** (custom) — Automate Twocaptcha tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **type-juggling** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **typefully-automation** (custom) — Automate Typefully tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **typescript-best-practices** (custom) — TypeScript best practices. Use when reading or editing any .ts or .tsx file. | Repo: tidak diketahui
+- **typless-automation** (custom) — Automate Typless tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **typography-expert** (custom) — Master typographic craft with type selection, pairing, scale, spacing, and readability best practices. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+
+## U
+
+- **u301-automation** (custom) — Automate U301 tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ui-taste** (custom) — Give your coding agent better UI taste. Build and polish web and iOS interfaces with Uizze's anti-ui-slop playbooks and optional real-product references. Use for UI design, implementation, redesign, critique, or a final visual review in Claude Code, Codex, Cursor, or Copilot. | Repo: tidak diketahui
+- **uk-business-english** (custom) — British business English writing style for professional communications — polished, understated, EN-GB spelling (colour, organise, centre). Use whenever the user is writing for a British audience: emails, chat messages, proposals, client communications, blog posts, web copy, or any business writing. | Repo: tidak diketahui
+- **unauthorized-access-common-services** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **unione-automation** (custom) — Automate Unione tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **unit-based-agent-semi-cascaded-full-duplex** (custom) — Build full-duplex voice dialogue systems using unit-based agent decomposition and semi-cascaded pipelines. Trigger phrases: 'build a full-duplex dialogue system', 'implement voice interaction with interruption handling', 'create a real-time conversational agent', 'design a semi-cascaded speech pipel | Repo: tidak diketahui
+- **unity-export** (custom) — Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **unreal-export** (custom) — Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **unslop** (custom) — Cut AI tells from any writing. | Repo: tidak diketahui
+- **updown-io-automation** (custom) — Automate Updown IO tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **upload-insecure-files** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **Uploadcare Automation** (custom) — Automate Uploadcare file management including listing, storing, inspecting, downloading, and organizing file groups through natural language commands | Repo: tidak diketahui
+- **uptimerobot-automation** (custom) — Automate Uptimerobot tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **us-business-english** (custom) — American business English writing style for professional communications — direct, action-oriented, EN-US spelling (color, organize, center). Use whenever the user is writing for an American audience: emails, chat messages, proposals, client communications, blog posts, web copy, or any business writi | Repo: tidak diketahui
+- **userlist-automation** (custom) — Automate Userlist tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **using-agent-skills** (custom) — Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand. This is the meta-skill that governs how all other skills are discovered and invoked. | Repo: tidak diketahui
+- **uv-workflow** (custom) — Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+
+## V
+
+- **v0-automation** (custom) — Automate V0 tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **vector-style** (custom) — Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity. | Repo: https://github.com/arjun988/blender-skills
+- **vegetation-artist** (custom) — Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **vehicle-artist** (custom) — Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **vendor-contract-reviewer** (custom) — Reads a pasted vendor, software, lease or supplier contract for the eight clauses that cost small businesses money, summarizes them in plain words with ratings (standard, negotiate, walk away), drafts the pushback email, flags what needs a lawyer, and keeps the renewal calendar. Use for: Every softw | Repo: tidak diketahui
+- **venly-automation** (custom) — Automate Venly tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **veo-automation** (custom) — Automate Veo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **vercel-composition-patterns** (custom) — React composition patterns that scale. Use when refactoring components with | Repo: tidak diketahui
+- **vercel-composition-patterns** (custom) — React composition patterns that scale. Use when refactoring components with | Repo: tidak diketahui
+- **vercel-react-best-practices** (custom) — React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, | Repo: tidak diketahui
+- **vercel-react-best-practices** (custom) — React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, | Repo: tidak diketahui
+- **vercel-react-native-skills** (custom) — React Native and Expo best practices for building performant mobile apps. Use | Repo: tidak diketahui
+- **vercel-react-view-transitions** (custom) — Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill whenever the user wants to add page transitions, animate route changes, create shared element animat | Repo: tidak diketahui
+- **verification-before-completion** (custom) — Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always | Repo: tidak diketahui
+- **verified-email** (custom) — Provides a complete workflow for implementing verified email retrieval | Repo: tidak diketahui
+- **verifiedemail-automation** (custom) — Automate Verifiedemail tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **veriphone-automation** (custom) — Automate Veriphone tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **vero-automation** (custom) — Automate Vero tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **verse-craft** (custom) — This skill should be used when the user asks to "write a poem", "write a limerick", "write a sonnet", "haiku", "villanelle", "ballad", "song lyrics", "a song for my character", "a rhyme", "rhyming couplets", "does this scan", "check the meter", "fix the rhythm of this poem", "rhyme scheme", "iambic | Repo: tidak diketahui
+- **vestaboard-automation** (custom) — Automate Vestaboard tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **vfx-fx** (custom) — Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP. | Repo: https://github.com/arjun988/blender-skills
+- **video** (custom) — When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For vide | Repo: tidak diketahui
+- **video-download** (custom) — | | Repo: tidak diketahui
+- **video-edit** (custom) — | | Repo: tidak diketahui
+- **video-editor** (custom) — Edit compelling videos with narrative structure, pacing, cuts, sound design, and color workflow. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **video-pro** (custom) — Handle professional video tasks with codecs, compression, aspect ratios, and delivery specifications. | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **video-shotcraft** (custom) — Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects | Repo: tidak diketahui
+- **video-toolkit** (custom) — Create professional videos autonomously using claude-code-video-toolkit — AI voiceovers, image generation, music, talking heads, and Remotion rendering. | Repo: tidak diketahui
+- **video-translate** (custom) — | | Repo: tidak diketahui
+- **video-understand** (custom) — | | Repo: tidak diketahui
+- **video2x** (custom) — Video2X AI video super-resolution (upscale) and frame interpolation wrapper. Use when upscaling a video with Real-ESRGAN/Real-CUGAN/Anime4K or interpolating frames with RIFE via k4yt3x/video2x. Requires a Vulkan GPU — does NOT run on the Muse VM (no GPU); use Google Colab free T4 or another GPU mach | Repo: https://github.com/k4yt3x/video2x
+- **videolingo** (custom) — Subtitle + dubbing video otomatis (Huanshere/VideoLingo) — ASR word-level, segmentasi subtitle, terjemahan LLM, dubbing multi-TTS via Streamlit/HTTP API. Pakai untuk versi bahasa lain dari dokumenter/Shorts, dengan catatan wajib API LLM. | Repo: tidak diketahui
+- **viral-animation-prompting** (custom) — Write prompts that make AI coding agents produce viral-quality animations as code (HTML, Canvas, SVG, Three.js). Covers persona framing, reference stacking, scene blocking, and iteration loops. Use when you want an AI to generate motion graphics, explainers, 3D scenes, or interactive animations — or | Repo: https://github.com/aicodedecode/awesome-muse-skills
+- **viral-reverse-engineering** (custom) — >- | Repo: tidak diketahui
+- **virustotal-automation** (custom) — Automate Virustotal tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **visme-automation** (custom) — Automate Visme tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **visual-console-eras** (custom) — Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation. | Repo: https://github.com/arjun988/blender-skills
+- **visual-style** (custom) — | | Repo: tidak diketahui
+- **vm-and-bytecode-reverse** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **voxel-style** (custom) — Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets. | Repo: https://github.com/arjun988/blender-skills
+
+## W
+
+- **waboxapp-automation** (custom) — Automate Waboxapp tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **wachete-automation** (custom) — Automate Wachete tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **waf-bypass-techniques** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **waiverfile-automation** (custom) — Automate Waiverfile tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **wakatime-automation** (custom) — Automate Wakatime tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **wati-automation** (custom) — Automate Wati tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Wave Accounting Automation** (custom) — Wave Accounting toolkit is not currently available as a native integration. No Wave-specific tools were found in the Composio platform. This skill is a placeholder pending future integration. | Repo: tidak diketahui
+- **wave_accounting-automation** (custom) — Automate Wave Accounting tasks via Rube MCP (Composio): invoices, customers, payments, and small business accounting. Always search tools first for current schemas. | Repo: tidak diketahui
+- **wear-compose-m3** (custom) — Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear | Repo: tidak diketahui
+- **wear-widgets** (custom) — Create, migrate, update, and verify Wear OS widgets using Glance Wear | Repo: tidak diketahui
+- **wearables-comms** (sistem) — Calls and Texts from Glasses | Repo: tidak diketahui
+- **weathermap-automation** (custom) — Automate Weathermap tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **web-artifacts-builder** (custom) — Suite of tools for creating elaborate, multi-component web artifacts in Muse using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex Muse Spaces, in-chat HTML widgets, or fullstack artifacts requiring state management, routing, or shadcn/ui components, not for simple | Repo: tidak diketahui
+- **web-cache-deception** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **web-design-guidelines** (custom) — Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practices". | Repo: tidak diketahui
+- **webapp-testing** (custom) — Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs. | Repo: tidak diketahui
+- **Webex Automation** (custom) — Automate Cisco Webex messaging, rooms, teams, webhooks, and people management through natural language commands | Repo: tidak diketahui
+- **webscraping-ai-automation** (custom) — Automate Webscraping AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **websocket-security** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **webvizio-automation** (custom) — Automate Webvizio tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **wechat-2d-render** (custom) — Clone or update https://github.com/sxhzju/wechat-2d and render the default WeChat-style 2D chat motion video with Remotion. Use when users ask for 微信聊天动画, wechat 2d chat render, 微信视频消息动效, or exporting the default demo from the wechat-2d project. | Repo: https://github.com/vibe-motion/skills
+- **what-did-i-get-done** (custom) — Summarize authored commits over a user-specified time period into a concise update | Repo: tidak diketahui
+- **whautomate-automation** (custom) — Automate Whautomate tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **whisperx** (custom) — WhisperX — ASR cepat (backend faster-whisper) + word-level timestamps akurat via forced alignment wav2vec2 + diarization pembicara (pyannote). Pakai untuk timing kata subtitle karaoke narasi Indonesia, transkrip video, dan label pembicara. Repo m-bain/whisperX, lisensi BSD-2-Clause. | Repo: tidak diketahui
+- **why** (custom) — Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior. | Repo: tidak diketahui
+- **wide-research** (sistem) — Wide Research | Repo: tidak diketahui
+- **windows-av-evasion** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **windows-lateral-movement** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **windows-privilege-escalation** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **winston-ai-automation** (custom) — Automate Winston AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **wit-ai-automation** (custom) — Automate Wit AI tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **wiz-automation** (custom) — Automate Wiz tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **wolfram-alpha-api-automation** (custom) — Automate Wolfram Alpha API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **woodpecker-co-automation** (custom) — Automate Woodpecker co tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **workable-automation** (custom) — Automate Workable tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Workday Automation** (custom) — Automate HR operations in Workday -- manage workers, time off requests, absence balances, and employee data through natural language commands. | Repo: tidak diketahui
+- **workiom-automation** (custom) — Automate Workiom tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **workout-planning** (sistem) — Workout Planning | Repo: tidak diketahui
+- **worksnaps-automation** (custom) — Automate Worksnaps tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **writer-automation** (custom) — Automate Writer tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **writing-for-agents** (custom) — Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. | Repo: tidak diketahui
+- **writing-skills** (custom) — Use when creating new skills, editing existing skills, or verifying skills work before deployment | Repo: tidak diketahui
+
+## X
+
+- **Xero Automation** (custom) — Xero Automation: manage invoices, contacts, payments, bank transactions, and accounts in Xero for cloud-based bookkeeping | Repo: tidak diketahui
+- **xlsx** (custom) — Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas and formatting, (2) Reading or analyzing dat | Repo: tidak diketahui
+- **xslt-injection** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **xss-cross-site-scripting** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+- **xxe-xml-external-entity** (custom) — >- | Repo: https://github.com/yaklang/hack-skills
+
+## Y
+
+- **y-gy-automation** (custom) — Automate Y Gy tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **yandex-automation** (custom) — Automate Yandex tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **yara-rule-authoring** (custom) — > | Repo: tidak diketahui
+- **yelp-automation** (custom) — Automate Yelp tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **ynab-automation** (custom) — Automate Ynab tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **yousearch-automation** (custom) — Automate Yousearch tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **youtube-clipper** (custom) — > | Repo: tidak diketahui
+- **youtube-downloader** (custom) — Download YouTube videos with customizable quality and format options. Use this skill when the user asks to download, save, or grab YouTube videos. Supports various quality settings (best, 1080p, 720p, 480p, 360p), multiple formats (mp4, webm, mkv), and audio-only downloads as MP3. | Repo: tidak diketahui
+- **youtube-scripts** (custom) — Writes retention-optimized long-form YouTube video scripts using a packaging-first workflow: title and thumbnail concepts before scripting, engineered first-30-second hooks, open loops and pattern interrupts for retention, inline B-roll and visual direction, and CTA/end-screen strategy. Use when the | Repo: tidak diketahui
+- **youtube-storytelling** (custom) — Plan, script, localize, and package YouTube long-form videos and Shorts using the Monkey Magic free storytelling course, without inventing facts. Use this skill whenever the user wants a YouTube script, vlog or Shorts structure, hook, title and thumbnail pack, beat sheet, retention plan, rasa map, v | Repo: tidak diketahui
+- **yt-hook-scripter** (custom) — Script the spoken opening that decides retention: the first 30 seconds of a long-form YouTube video or the first 3 seconds of a YouTube Short. Uses 2026 patterns (restate-and-raise, cold-open payoff tease, question-and-contract, and the 3-second frame-one Shorts hook with a designed loop) to confirm | Repo: tidak diketahui
+
+## Z
+
+- **zenrows-automation** (custom) — Automate Zenrows tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zenserp-automation** (custom) — Automate Zenserp tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zeplin-automation** (custom) — Automate Zeplin tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zero-based-budget** (custom) — > | Repo: tidak diketahui
+- **zerobounce-automation** (custom) — Automate Zerobounce tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **Zoho Books Automation** (custom) — Automate Zoho Books accounting workflows including invoice creation, bill management, contact lookup, payment tracking, and multi-organization support through natural language commands | Repo: tidak diketahui
+- **Zoho Desk Automation** (custom) — Zoho Desk automation via Rube MCP -- toolkit not currently available in Composio; no ZOHO_DESK_ tools found | Repo: tidak diketahui
+- **zoho-automation** (custom) — Automate Zoho tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho-bigin-automation** (custom) — Automate Zoho Bigin tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho-inventory-automation** (custom) — Automate Zoho Inventory tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho-invoice-automation** (custom) — Automate Zoho Invoice tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho-mail-automation** (custom) — Automate Zoho Mail tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho_bigin-automation** (custom) — Automate Zoho Bigin tasks via Rube MCP (Composio): pipelines, contacts, companies, products, and small business CRM. Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho_books-automation** (custom) — Automate Zoho Books tasks via Rube MCP (Composio): invoices, expenses, contacts, payments, and accounting. Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho_desk-automation** (custom) — Automate Zoho Desk tasks via Rube MCP (Composio): tickets, contacts, agents, departments, and help desk operations. Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho_inventory-automation** (custom) — Automate Zoho Inventory tasks via Rube MCP (Composio): items, orders, warehouses, shipments, and stock management. Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho_invoice-automation** (custom) — Automate Zoho Invoice tasks via Rube MCP (Composio): invoices, estimates, expenses, clients, and payment tracking. Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoho_mail-automation** (custom) — Automate Zoho Mail tasks via Rube MCP (Composio): email sending, folders, labels, and mailbox management. Always search tools first for current schemas. | Repo: tidak diketahui
+- **zoominfo-automation** (custom) — Automate Zoominfo tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zylvie-automation** (custom) — Automate Zylvie tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
+- **zyte-api-automation** (custom) — Automate Zyte API tasks via Rube MCP (Composio). Always search tools first for current schemas. | Repo: tidak diketahui
